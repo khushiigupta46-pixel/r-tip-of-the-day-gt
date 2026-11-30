@@ -21,5 +21,4 @@ This presentation demonstrates how to create, format, and customize tables in R 
 - Reveal.js
 
 ## Author
-
 Khushi Kumari
