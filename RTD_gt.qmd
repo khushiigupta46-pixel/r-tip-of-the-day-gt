@@ -1,0 +1,353 @@
+---
+title: "Tables with gt"
+subtitle: "R Tip of the Day"
+author: "Khushi Kumari"
+date: "December 1, 2026"
+format:
+  revealjs:
+    theme: serif
+    slide-number: c/t
+    show-slide-number: all
+    incremental: true
+    transition: none
+    code-line-numbers: true
+    code-copy: true
+    highlight-style: github
+---
+
+```{r}
+#| include: false
+
+library(gt)
+library(tidyverse)
+```
+
+```{r}
+#| include: false
+housing_summary <- txhousing |>
+  group_by(city) |>
+  summarise(
+    total_sales = sum(sales, na.rm = TRUE),
+    avg_sales = mean(sales, na.rm = TRUE),
+    avg_price = mean(median, na.rm = TRUE),
+    avg_inventory = mean(inventory, na.rm = TRUE)
+  ) |>
+  arrange(desc(total_sales)) |>
+  head(5)
+```
+
+
+## What is gt 
+- gt stands for Grammar of Tables.
+- It is an R package used to create and customize tables.
+- It transforms ordinary data frames into presentation-ready tables.
+- Like ggplot2, it helps to build and customize the output step by step in form of tables. 
+
+::: {.fragment .fade-up}
+
+**Dataset used: Texas Housing Market**
+
+Monthly Texas housing market data, summarized to compare 
+the five markets with the highest total home sales.
+:::
+
+## Why use gt?
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+**Ordinary data frame**
+
+```{r}
+#| echo: false
+
+housing_summary |>
+  select(city, total_sales, avg_price) |>
+  head(5)
+```
+
+:::
+
+::: {.column width="50%"}
+
+**Using gt**
+
+```{r}
+#| echo: false
+
+housing_summary |>
+  select(city, total_sales, avg_price) |>
+  head(5) |>
+  gt()
+```
+
+:::
+
+::::
+
+::: {.fragment .fade-up}
+
+Same data, but better way to present.
+
+:::
+
+## Creating a basic table
+
+`gt()` converts a data frame into a customizable table.
+
+```{r}
+#| echo: true
+
+housing_summary |>
+  gt()
+```
+
+
+## Adding context {auto-animate=true}
+
+`tab_header()` adds a title and subtitle.
+
+```{r}
+#| echo: true
+#| code-line-numbers: "3-5"
+#| output-location: fragment
+
+housing_summary |>
+  gt() |>
+  tab_header(
+    title = "Texas Housing Market",
+    subtitle = "Top five markets by total sales")
+```
+
+## Renaming columns {.smaller}
+
+::: {style="font-size: 0.8em;"}
+
+`cols_label()` changes the displayed column headings.
+```{r}
+#| echo: true
+#| code-line-numbers: "7-13"
+#| output-location: fragment
+
+housing_table <- housing_summary |>
+  gt() |>
+  tab_header(
+    title = "Texas Housing Market",
+    subtitle = "Top five markets by total sales"
+  ) |>
+  cols_label(
+    city = "Market",
+    total_sales = "Total Sales",
+    avg_sales = "Monthly Sales",
+    avg_price = "Avg. Median Price",
+    avg_inventory = "Inventory"
+  )
+
+housing_table
+```
+:::
+
+## Formatting values {.smaller}
+::: {style="font-size: 0.8em;"}
+
+- `fmt_number()` controls decimal places and separators.
+- `fmt_currency()` formats monetary values.
+
+```{r}
+#| echo: true
+#| code-line-numbers: "|2-5|6-9|10-13"
+#| output-location: fragment
+
+housing_table |>
+  fmt_number(
+    columns = c(total_sales, avg_sales),
+    decimals = 0
+  ) |>
+  fmt_currency(
+    columns = avg_price,
+    decimals = 0
+  ) |>
+  fmt_number(
+    columns = avg_inventory,
+    decimals = 1
+  )
+```
+
+```{r}
+#| include: false
+
+formatted_table <- housing_table |>
+  fmt_number(
+    columns = c(total_sales, avg_sales),
+    decimals = 0
+  ) |>
+  fmt_currency(
+    columns = avg_price,
+    decimals = 0
+  ) |>
+  fmt_number(
+    columns = avg_inventory,
+    decimals = 1
+  )
+```
+:::
+
+## Organizing information {.smaller}
+
+`tab_spanner()` groups related columns under a common heading.
+
+```{r}
+#| echo: true
+#| code-line-numbers: "|2-5|6-9"
+#| output-location: fragment
+
+formatted_table |>
+  tab_spanner(
+    label = "Sales Activity",
+    columns = c(total_sales, avg_sales)
+  ) |>
+  tab_spanner(
+    label = "Market Indicators",
+    columns = c(avg_price, avg_inventory)
+  )
+```
+
+## Adding colors {.smaller}
+
+`data_color()` applies colors based on the values in a column.
+
+```{r}
+#| echo: true
+#| code-line-numbers: "2-5"
+#| output-location: fragment
+
+colored_table <- formatted_table |>
+  data_color(
+    columns = avg_price,
+    palette = c("#E0F2F1", "#00897B")
+  )
+
+colored_table
+```
+
+Darker colors represent higher housing prices.
+
+## Highlighting important values {.smaller}
+
+`tab_style()` allows us to customize specific cells.
+
+```{r}
+#| echo: true
+#| code-line-numbers: "|2|3|4-7"
+#| output-location: fragment
+
+highlighted_table <- colored_table |>
+  tab_style(
+    style = cell_fill(color = "red"),
+    locations = cells_body(
+      columns = total_sales,
+      rows = total_sales == max(total_sales)
+    )
+  )
+
+highlighted_table
+```
+
+The market with the highest total sales is highlighted.
+
+## Customizing appearance {.smaller}
+
+`tab_options()` controls the overall appearance of a table.
+
+```{r}
+#| echo: true
+#| code-line-numbers: "|3|4|5|6"
+#| output-location: fragment
+
+styled_table <- highlighted_table |>
+  tab_options(
+    heading.background.color = "#DCEDEA",
+    column_labels.background.color = "#E8E8E8",
+    table.font.size = px(20),
+    data_row.padding = px(8)
+  )
+
+styled_table
+```
+
+## Adding notes and sources {.smaller}
+
+- `tab_source_note()` identifies the data source.
+- `tab_footnote()` provides additional explanations.
+
+```{r}
+#| echo: true
+#| code-line-numbers: "|2-4|5-8"
+#| output-location: slide
+
+final_table <- styled_table |>
+  tab_source_note(
+    source_note = "Source: txhousing, ggplot2 package"
+  ) |>
+  tab_footnote(
+    footnote = "Average of monthly median sale prices.",
+    locations = cells_column_labels(columns = avg_price)
+  )
+
+final_table
+```
+
+## Before vs. After {.smaller}
+:::: {.columns}
+
+::: {.column width="50%"}
+**Before:**
+
+```{r}
+#| echo: false
+
+housing_summary
+```
+
+:::: 
+
+::: {.column width="50%"}
+**After:**
+
+```{r}
+#| echo: false
+
+final_table
+```
+
+
+:::
+
+::::
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
