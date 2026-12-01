@@ -13,6 +13,7 @@ format:
     code-line-numbers: true
     code-copy: true
     highlight-style: github
+    footer: "[gt Documentation](https://gt.rstudio.com/) | [ Referance](https://gt.rstudio.com/reference/)"
 ---
 
 ```{r}
@@ -30,9 +31,8 @@ housing_summary <- txhousing |>
     total_sales = sum(sales, na.rm = TRUE),
     avg_sales = mean(sales, na.rm = TRUE),
     avg_price = mean(median, na.rm = TRUE),
-    avg_inventory = mean(inventory, na.rm = TRUE)
-  ) |>
-  arrange(desc(total_sales)) |>
+    avg_inventory = mean(inventory, na.rm = TRUE)) |>
+arrange(desc(total_sales)) |>
   head(5)
 ```
 
@@ -41,14 +41,20 @@ housing_summary <- txhousing |>
 - gt stands for Grammar of Tables.
 - It is an R package used to create and customize tables.
 - It transforms ordinary data frames into presentation-ready tables.
-- Like ggplot2, it helps to build and customize the output step by step in form of tables. 
+- Similar to ggplot2, gt allows us to build and customize tables step by step. 
 
+::: {.notes}
+
+Just as ggplot2 helps us create graphs, gt helps us create professional and customizable tables.
+
+I will be using the Texas Housing dataset today.
+
+:::
 ::: {.fragment .fade-up}
 
 **Dataset used: Texas Housing Market**
 
-Monthly Texas housing market data, summarized to compare 
-the five markets with the highest total home sales.
+Monthly Texas housing market data, summarized to compare the five markets with the highest total home sales.
 :::
 
 ## Why use gt?
@@ -92,6 +98,12 @@ Same data, but better way to present.
 
 :::
 
+::: {.notes}
+Here, we have the exact same data presented in two different ways.
+On the left is an ordinary data frame, and on the right is a table created using gt.
+The main advantage is that we can control how our information is presented without changing the actual data.
+:::
+
 ## Creating a basic table
 
 `gt()` converts a data frame into a customizable table.
@@ -103,6 +115,15 @@ housing_summary |>
   gt()
 ```
 
+::: {.notes}
+
+Getting started with gt is very simple.
+
+We take an existing data frame and pipe it into the gt function.
+
+This creates our basic table, which we can now customize step by step.
+
+:::
 
 ## Adding context {auto-animate=true}
 
@@ -119,6 +140,14 @@ housing_summary |>
     title = "Texas Housing Market",
     subtitle = "Top five markets by total sales")
 ```
+
+::: {.notes}
+
+The first thing I want to do is give the table some context.
+
+Using tab_header, we can specify a title and subtitle. This helps the reader to immediately know what the table is telling them. 
+
+:::
 
 ## Renaming columns {.smaller}
 
@@ -139,15 +168,19 @@ housing_table <- housing_summary |>
   cols_label(
     city = "Market",
     total_sales = "Total Sales",
-    avg_sales = "Monthly Sales",
+    avg_sales = "Avg. Monthly Sales",
     avg_price = "Avg. Median Price",
-    avg_inventory = "Inventory"
+    avg_inventory = "Avg. Inventory"
   )
 
 housing_table
 ```
 :::
 
+::: {.notes}
+
+Here, I have used cols_label() to rename the displayed column headings without changing the actual variable names in the dataset. We write the original column name on left and new label we want to display on the right. 
+:::
 ## Formatting values {.smaller}
 ::: {style="font-size: 0.8em;"}
 
@@ -193,6 +226,14 @@ formatted_table <- housing_table |>
 ```
 :::
 
+::: {.notes}
+With fmt_number, I am removing unnecessary decimal places from the sales columns and keeping one decimal place for average inventory.
+
+With fmt_currency, I am displaying housing prices as dollar amounts.
+
+This is only matters how the data is presented. 
+:::
+
 ## Organizing information {.smaller}
 
 `tab_spanner()` groups related columns under a common heading.
@@ -202,7 +243,7 @@ formatted_table <- housing_table |>
 #| code-line-numbers: "|2-5|6-9"
 #| output-location: fragment
 
-formatted_table |>
+grouped_table <- formatted_table |>
   tab_spanner(
     label = "Sales Activity",
     columns = c(total_sales, avg_sales)
@@ -211,7 +252,15 @@ formatted_table |>
     label = "Market Indicators",
     columns = c(avg_price, avg_inventory)
   )
+
+grouped_table
 ```
+
+:::{.notes}
+Using tab_spanner, I can also group these columns under a shared heading.
+
+Here, I grouped total and average monthly sales under Sales Activity, and price and inventory under Market Indicators.
+:::
 
 ## Adding colors {.smaller}
 
@@ -222,7 +271,7 @@ formatted_table |>
 #| code-line-numbers: "2-5"
 #| output-location: fragment
 
-colored_table <- formatted_table |>
+colored_table <- grouped_table |>
   data_color(
     columns = avg_price,
     palette = c("#E0F2F1", "#00897B")
@@ -232,6 +281,10 @@ colored_table
 ```
 
 Darker colors represent higher housing prices.
+
+:::{.notes}
+Here, I have used data_color() to color specific columns, using the columns argument to select the columns and palette to specify the colors I want to use.
+:::
 
 ## Highlighting important values {.smaller}
 
@@ -244,7 +297,7 @@ Darker colors represent higher housing prices.
 
 highlighted_table <- colored_table |>
   tab_style(
-    style = cell_fill(color = "red"),
+    style = cell_fill(color = "#d13e2c"),
     locations = cells_body(
       columns = total_sales,
       rows = total_sales == max(total_sales)
@@ -255,6 +308,10 @@ highlighted_table
 ```
 
 The market with the highest total sales is highlighted.
+
+:::{.notes}
+Here, I have used tab_style() to highlight specific cells. The style argument specifies the red fill color, and the locations specifies which cells to highlight. for Columns and rows, I am selecting the cell with the highest total sales.
+:::
 
 ## Customizing appearance {.smaller}
 
@@ -267,14 +324,18 @@ The market with the highest total sales is highlighted.
 
 styled_table <- highlighted_table |>
   tab_options(
-    heading.background.color = "#DCEDEA",
-    column_labels.background.color = "#E8E8E8",
+    heading.background.color = "#003366",
+    column_labels.background.color = "#e3ddd0",
     table.font.size = px(20),
     data_row.padding = px(8)
   )
 
 styled_table
 ```
+
+:::{.notes}
+Here, I have used tab_options() to customize the overall appearance of the table by changing the header and column label background colors, font size, and spacing between rows.
+:::
 
 ## Adding notes and sources {.smaller}
 
@@ -298,6 +359,10 @@ final_table <- styled_table |>
 final_table
 ```
 
+:::{.notes}
+Tab_source_note allows us to identify where our data comes from.
+Tab_footnote allows us to provide additional explanations for specific parts of the table.
+:::
 ## Before vs. After {.smaller}
 :::: {.columns}
 
@@ -326,7 +391,12 @@ final_table
 
 ::::
 
+## References
+- https://gt.rstudio.com/articles/gt.html
+- https://gt.rstudio.com/reference/index.html
+- [Quarto Reveal.js Documentation](https://quarto.org/docs/presentations/revealjs/)
 
+Questions?
 
 
 

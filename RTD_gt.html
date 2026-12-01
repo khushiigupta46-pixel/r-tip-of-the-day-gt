@@ -216,8 +216,22 @@ Khushi Kumari
 <li class="fragment">gt stands for Grammar of Tables.</li>
 <li class="fragment">It is an R package used to create and customize tables.</li>
 <li class="fragment">It transforms ordinary data frames into presentation-ready tables.</li>
-<li class="fragment">Like ggplot2, it helps to build and customize the output step by step in form of tables.</li>
+<li class="fragment">Similar to ggplot2, gt allows us to build and customize tables step by step.</li>
 </ul>
+<aside class="notes">
+<p>Just as ggplot2 helps us create graphs, gt helps us create professional and customizable tables.</p>
+<p>I will be using the Texas Housing dataset today.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 <div class="fragment fade-up">
 <p><strong>Dataset used: Texas Housing Market</strong></p>
 <p>Monthly Texas housing market data, summarized to compare the five markets with the highest total home sales.</p>
@@ -244,23 +258,23 @@ Khushi Kumari
 <p><strong>Using gt</strong></p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="hasyjpsrvs" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#hasyjpsrvs table {
+<div id="lmzuppjqbr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#lmzuppjqbr table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#hasyjpsrvs thead, #hasyjpsrvs tbody, #hasyjpsrvs tfoot, #hasyjpsrvs tr, #hasyjpsrvs td, #hasyjpsrvs th {
+#lmzuppjqbr thead, #lmzuppjqbr tbody, #lmzuppjqbr tfoot, #lmzuppjqbr tr, #lmzuppjqbr td, #lmzuppjqbr th {
   border-style: none;
 }
 
-#hasyjpsrvs p {
+#lmzuppjqbr p {
   margin: 0;
   padding: 0;
 }
 
-#hasyjpsrvs .gt_table {
+#lmzuppjqbr .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -286,12 +300,12 @@ Khushi Kumari
   border-left-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_caption {
+#lmzuppjqbr .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#hasyjpsrvs .gt_title {
+#lmzuppjqbr .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -303,7 +317,7 @@ Khushi Kumari
   border-bottom-width: 0;
 }
 
-#hasyjpsrvs .gt_subtitle {
+#lmzuppjqbr .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -315,7 +329,7 @@ Khushi Kumari
   border-top-width: 0;
 }
 
-#hasyjpsrvs .gt_heading {
+#lmzuppjqbr .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -327,13 +341,13 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_bottom_border {
+#lmzuppjqbr .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_col_headings {
+#lmzuppjqbr .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -348,7 +362,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_col_heading {
+#lmzuppjqbr .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -368,7 +382,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#hasyjpsrvs .gt_column_spanner_outer {
+#lmzuppjqbr .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -380,15 +394,15 @@ Khushi Kumari
   padding-right: 4px;
 }
 
-#hasyjpsrvs .gt_column_spanner_outer:first-child {
+#lmzuppjqbr .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#hasyjpsrvs .gt_column_spanner_outer:last-child {
+#lmzuppjqbr .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#hasyjpsrvs .gt_column_spanner {
+#lmzuppjqbr .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -400,11 +414,11 @@ Khushi Kumari
   width: 100%;
 }
 
-#hasyjpsrvs .gt_spanner_row {
+#lmzuppjqbr .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#hasyjpsrvs .gt_group_heading {
+#lmzuppjqbr .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -430,7 +444,7 @@ Khushi Kumari
   text-align: left;
 }
 
-#hasyjpsrvs .gt_empty_group_heading {
+#lmzuppjqbr .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -445,15 +459,15 @@ Khushi Kumari
   vertical-align: middle;
 }
 
-#hasyjpsrvs .gt_from_md > :first-child {
+#lmzuppjqbr .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#hasyjpsrvs .gt_from_md > :last-child {
+#lmzuppjqbr .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#hasyjpsrvs .gt_row {
+#lmzuppjqbr .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -472,7 +486,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#hasyjpsrvs .gt_stub {
+#lmzuppjqbr .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -485,7 +499,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#hasyjpsrvs .gt_stub_row_group {
+#lmzuppjqbr .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -499,15 +513,15 @@ Khushi Kumari
   vertical-align: top;
 }
 
-#hasyjpsrvs .gt_row_group_first td {
+#lmzuppjqbr .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#hasyjpsrvs .gt_row_group_first th {
+#lmzuppjqbr .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#hasyjpsrvs .gt_summary_row {
+#lmzuppjqbr .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -517,16 +531,16 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#hasyjpsrvs .gt_first_summary_row {
+#lmzuppjqbr .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_first_summary_row.thick {
+#lmzuppjqbr .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#hasyjpsrvs .gt_last_summary_row {
+#lmzuppjqbr .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -536,7 +550,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_grand_summary_row {
+#lmzuppjqbr .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -546,7 +560,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#hasyjpsrvs .gt_first_grand_summary_row {
+#lmzuppjqbr .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -556,7 +570,7 @@ Khushi Kumari
   border-top-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_last_grand_summary_row_top {
+#lmzuppjqbr .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -566,11 +580,11 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_striped {
+#lmzuppjqbr .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#hasyjpsrvs .gt_table_body {
+#lmzuppjqbr .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -579,7 +593,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_footnotes {
+#lmzuppjqbr .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -593,7 +607,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_footnote {
+#lmzuppjqbr .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -602,7 +616,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#hasyjpsrvs .gt_sourcenotes {
+#lmzuppjqbr .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -616,7 +630,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#hasyjpsrvs .gt_sourcenote {
+#lmzuppjqbr .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -624,72 +638,72 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#hasyjpsrvs .gt_left {
+#lmzuppjqbr .gt_left {
   text-align: left;
 }
 
-#hasyjpsrvs .gt_center {
+#lmzuppjqbr .gt_center {
   text-align: center;
 }
 
-#hasyjpsrvs .gt_right {
+#lmzuppjqbr .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#hasyjpsrvs .gt_font_normal {
+#lmzuppjqbr .gt_font_normal {
   font-weight: normal;
 }
 
-#hasyjpsrvs .gt_font_bold {
+#lmzuppjqbr .gt_font_bold {
   font-weight: bold;
 }
 
-#hasyjpsrvs .gt_font_italic {
+#lmzuppjqbr .gt_font_italic {
   font-style: italic;
 }
 
-#hasyjpsrvs .gt_super {
+#lmzuppjqbr .gt_super {
   font-size: 65%;
 }
 
-#hasyjpsrvs .gt_footnote_marks {
+#lmzuppjqbr .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#hasyjpsrvs .gt_asterisk {
+#lmzuppjqbr .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#hasyjpsrvs .gt_indent_1 {
+#lmzuppjqbr .gt_indent_1 {
   text-indent: 5px;
 }
 
-#hasyjpsrvs .gt_indent_2 {
+#lmzuppjqbr .gt_indent_2 {
   text-indent: 10px;
 }
 
-#hasyjpsrvs .gt_indent_3 {
+#lmzuppjqbr .gt_indent_3 {
   text-indent: 15px;
 }
 
-#hasyjpsrvs .gt_indent_4 {
+#lmzuppjqbr .gt_indent_4 {
   text-indent: 20px;
 }
 
-#hasyjpsrvs .gt_indent_5 {
+#lmzuppjqbr .gt_indent_5 {
   text-indent: 25px;
 }
 
-#hasyjpsrvs .katex-display {
+#lmzuppjqbr .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#hasyjpsrvs div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#lmzuppjqbr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -738,6 +752,19 @@ Khushi Kumari
 <div class="fragment fade-up">
 <p>Same data, but better way to present.</p>
 </div>
+<aside class="notes">
+<p>Here, we have the exact same data presented in two different ways. On the left is an ordinary data frame, and on the right is a table created using gt. The main advantage is that we can control how our information is presented without changing the actual data.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="creating-a-basic-table" class="slide level2">
 <h2>Creating a basic table</h2>
@@ -746,23 +773,23 @@ Khushi Kumari
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href=""></a>housing_summary <span class="sc">|&gt;</span></span>
 <span id="cb2-2"><a href=""></a>  <span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="kmkyxmhwkg" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#kmkyxmhwkg table {
+<div id="nwppcelcnb" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#nwppcelcnb table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#kmkyxmhwkg thead, #kmkyxmhwkg tbody, #kmkyxmhwkg tfoot, #kmkyxmhwkg tr, #kmkyxmhwkg td, #kmkyxmhwkg th {
+#nwppcelcnb thead, #nwppcelcnb tbody, #nwppcelcnb tfoot, #nwppcelcnb tr, #nwppcelcnb td, #nwppcelcnb th {
   border-style: none;
 }
 
-#kmkyxmhwkg p {
+#nwppcelcnb p {
   margin: 0;
   padding: 0;
 }
 
-#kmkyxmhwkg .gt_table {
+#nwppcelcnb .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -788,12 +815,12 @@ Khushi Kumari
   border-left-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_caption {
+#nwppcelcnb .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#kmkyxmhwkg .gt_title {
+#nwppcelcnb .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -805,7 +832,7 @@ Khushi Kumari
   border-bottom-width: 0;
 }
 
-#kmkyxmhwkg .gt_subtitle {
+#nwppcelcnb .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -817,7 +844,7 @@ Khushi Kumari
   border-top-width: 0;
 }
 
-#kmkyxmhwkg .gt_heading {
+#nwppcelcnb .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -829,13 +856,13 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_bottom_border {
+#nwppcelcnb .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_col_headings {
+#nwppcelcnb .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -850,7 +877,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_col_heading {
+#nwppcelcnb .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -870,7 +897,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#kmkyxmhwkg .gt_column_spanner_outer {
+#nwppcelcnb .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -882,15 +909,15 @@ Khushi Kumari
   padding-right: 4px;
 }
 
-#kmkyxmhwkg .gt_column_spanner_outer:first-child {
+#nwppcelcnb .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#kmkyxmhwkg .gt_column_spanner_outer:last-child {
+#nwppcelcnb .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#kmkyxmhwkg .gt_column_spanner {
+#nwppcelcnb .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -902,11 +929,11 @@ Khushi Kumari
   width: 100%;
 }
 
-#kmkyxmhwkg .gt_spanner_row {
+#nwppcelcnb .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#kmkyxmhwkg .gt_group_heading {
+#nwppcelcnb .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -932,7 +959,7 @@ Khushi Kumari
   text-align: left;
 }
 
-#kmkyxmhwkg .gt_empty_group_heading {
+#nwppcelcnb .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -947,15 +974,15 @@ Khushi Kumari
   vertical-align: middle;
 }
 
-#kmkyxmhwkg .gt_from_md > :first-child {
+#nwppcelcnb .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#kmkyxmhwkg .gt_from_md > :last-child {
+#nwppcelcnb .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#kmkyxmhwkg .gt_row {
+#nwppcelcnb .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -974,7 +1001,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#kmkyxmhwkg .gt_stub {
+#nwppcelcnb .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -987,7 +1014,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#kmkyxmhwkg .gt_stub_row_group {
+#nwppcelcnb .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1001,15 +1028,15 @@ Khushi Kumari
   vertical-align: top;
 }
 
-#kmkyxmhwkg .gt_row_group_first td {
+#nwppcelcnb .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#kmkyxmhwkg .gt_row_group_first th {
+#nwppcelcnb .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#kmkyxmhwkg .gt_summary_row {
+#nwppcelcnb .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1019,16 +1046,16 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#kmkyxmhwkg .gt_first_summary_row {
+#nwppcelcnb .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_first_summary_row.thick {
+#nwppcelcnb .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#kmkyxmhwkg .gt_last_summary_row {
+#nwppcelcnb .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1038,7 +1065,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_grand_summary_row {
+#nwppcelcnb .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1048,7 +1075,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#kmkyxmhwkg .gt_first_grand_summary_row {
+#nwppcelcnb .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1058,7 +1085,7 @@ Khushi Kumari
   border-top-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_last_grand_summary_row_top {
+#nwppcelcnb .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1068,11 +1095,11 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_striped {
+#nwppcelcnb .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#kmkyxmhwkg .gt_table_body {
+#nwppcelcnb .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1081,7 +1108,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_footnotes {
+#nwppcelcnb .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1095,7 +1122,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_footnote {
+#nwppcelcnb .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1104,7 +1131,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#kmkyxmhwkg .gt_sourcenotes {
+#nwppcelcnb .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1118,7 +1145,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#kmkyxmhwkg .gt_sourcenote {
+#nwppcelcnb .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1126,72 +1153,72 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#kmkyxmhwkg .gt_left {
+#nwppcelcnb .gt_left {
   text-align: left;
 }
 
-#kmkyxmhwkg .gt_center {
+#nwppcelcnb .gt_center {
   text-align: center;
 }
 
-#kmkyxmhwkg .gt_right {
+#nwppcelcnb .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#kmkyxmhwkg .gt_font_normal {
+#nwppcelcnb .gt_font_normal {
   font-weight: normal;
 }
 
-#kmkyxmhwkg .gt_font_bold {
+#nwppcelcnb .gt_font_bold {
   font-weight: bold;
 }
 
-#kmkyxmhwkg .gt_font_italic {
+#nwppcelcnb .gt_font_italic {
   font-style: italic;
 }
 
-#kmkyxmhwkg .gt_super {
+#nwppcelcnb .gt_super {
   font-size: 65%;
 }
 
-#kmkyxmhwkg .gt_footnote_marks {
+#nwppcelcnb .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#kmkyxmhwkg .gt_asterisk {
+#nwppcelcnb .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#kmkyxmhwkg .gt_indent_1 {
+#nwppcelcnb .gt_indent_1 {
   text-indent: 5px;
 }
 
-#kmkyxmhwkg .gt_indent_2 {
+#nwppcelcnb .gt_indent_2 {
   text-indent: 10px;
 }
 
-#kmkyxmhwkg .gt_indent_3 {
+#nwppcelcnb .gt_indent_3 {
   text-indent: 15px;
 }
 
-#kmkyxmhwkg .gt_indent_4 {
+#nwppcelcnb .gt_indent_4 {
   text-indent: 20px;
 }
 
-#kmkyxmhwkg .gt_indent_5 {
+#nwppcelcnb .gt_indent_5 {
   text-indent: 25px;
 }
 
-#kmkyxmhwkg .katex-display {
+#nwppcelcnb .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#kmkyxmhwkg div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#nwppcelcnb div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1248,6 +1275,21 @@ Khushi Kumari
 </div>
 </div>
 </div>
+<aside class="notes">
+<p>Getting started with gt is very simple.</p>
+<p>We take an existing data frame and pipe it into the gt function.</p>
+<p>This creates our basic table, which we can now customize step by step.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="adding-context" class="slide level2" data-auto-animate="true">
 <h2 data-id="quarto-animate-title">Adding context</h2>
@@ -1261,23 +1303,23 @@ Khushi Kumari
 </div>
 <div class="cell fragment">
 <div class="cell-output-display">
-<div id="xeggdtkunl" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#xeggdtkunl table {
+<div id="cvicxoxtfo" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#cvicxoxtfo table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#xeggdtkunl thead, #xeggdtkunl tbody, #xeggdtkunl tfoot, #xeggdtkunl tr, #xeggdtkunl td, #xeggdtkunl th {
+#cvicxoxtfo thead, #cvicxoxtfo tbody, #cvicxoxtfo tfoot, #cvicxoxtfo tr, #cvicxoxtfo td, #cvicxoxtfo th {
   border-style: none;
 }
 
-#xeggdtkunl p {
+#cvicxoxtfo p {
   margin: 0;
   padding: 0;
 }
 
-#xeggdtkunl .gt_table {
+#cvicxoxtfo .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1303,12 +1345,12 @@ Khushi Kumari
   border-left-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_caption {
+#cvicxoxtfo .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#xeggdtkunl .gt_title {
+#cvicxoxtfo .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1320,7 +1362,7 @@ Khushi Kumari
   border-bottom-width: 0;
 }
 
-#xeggdtkunl .gt_subtitle {
+#cvicxoxtfo .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1332,7 +1374,7 @@ Khushi Kumari
   border-top-width: 0;
 }
 
-#xeggdtkunl .gt_heading {
+#cvicxoxtfo .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1344,13 +1386,13 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_bottom_border {
+#cvicxoxtfo .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_col_headings {
+#cvicxoxtfo .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1365,7 +1407,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_col_heading {
+#cvicxoxtfo .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1385,7 +1427,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#xeggdtkunl .gt_column_spanner_outer {
+#cvicxoxtfo .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1397,15 +1439,15 @@ Khushi Kumari
   padding-right: 4px;
 }
 
-#xeggdtkunl .gt_column_spanner_outer:first-child {
+#cvicxoxtfo .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#xeggdtkunl .gt_column_spanner_outer:last-child {
+#cvicxoxtfo .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#xeggdtkunl .gt_column_spanner {
+#cvicxoxtfo .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1417,11 +1459,11 @@ Khushi Kumari
   width: 100%;
 }
 
-#xeggdtkunl .gt_spanner_row {
+#cvicxoxtfo .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#xeggdtkunl .gt_group_heading {
+#cvicxoxtfo .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1447,7 +1489,7 @@ Khushi Kumari
   text-align: left;
 }
 
-#xeggdtkunl .gt_empty_group_heading {
+#cvicxoxtfo .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1462,15 +1504,15 @@ Khushi Kumari
   vertical-align: middle;
 }
 
-#xeggdtkunl .gt_from_md > :first-child {
+#cvicxoxtfo .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#xeggdtkunl .gt_from_md > :last-child {
+#cvicxoxtfo .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#xeggdtkunl .gt_row {
+#cvicxoxtfo .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1489,7 +1531,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#xeggdtkunl .gt_stub {
+#cvicxoxtfo .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1502,7 +1544,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xeggdtkunl .gt_stub_row_group {
+#cvicxoxtfo .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1516,15 +1558,15 @@ Khushi Kumari
   vertical-align: top;
 }
 
-#xeggdtkunl .gt_row_group_first td {
+#cvicxoxtfo .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#xeggdtkunl .gt_row_group_first th {
+#cvicxoxtfo .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#xeggdtkunl .gt_summary_row {
+#cvicxoxtfo .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1534,16 +1576,16 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xeggdtkunl .gt_first_summary_row {
+#cvicxoxtfo .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_first_summary_row.thick {
+#cvicxoxtfo .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#xeggdtkunl .gt_last_summary_row {
+#cvicxoxtfo .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1553,7 +1595,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_grand_summary_row {
+#cvicxoxtfo .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1563,7 +1605,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xeggdtkunl .gt_first_grand_summary_row {
+#cvicxoxtfo .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1573,7 +1615,7 @@ Khushi Kumari
   border-top-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_last_grand_summary_row_top {
+#cvicxoxtfo .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1583,11 +1625,11 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_striped {
+#cvicxoxtfo .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#xeggdtkunl .gt_table_body {
+#cvicxoxtfo .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1596,7 +1638,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_footnotes {
+#cvicxoxtfo .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1610,7 +1652,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_footnote {
+#cvicxoxtfo .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1619,7 +1661,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xeggdtkunl .gt_sourcenotes {
+#cvicxoxtfo .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1633,7 +1675,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#xeggdtkunl .gt_sourcenote {
+#cvicxoxtfo .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1641,72 +1683,72 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xeggdtkunl .gt_left {
+#cvicxoxtfo .gt_left {
   text-align: left;
 }
 
-#xeggdtkunl .gt_center {
+#cvicxoxtfo .gt_center {
   text-align: center;
 }
 
-#xeggdtkunl .gt_right {
+#cvicxoxtfo .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#xeggdtkunl .gt_font_normal {
+#cvicxoxtfo .gt_font_normal {
   font-weight: normal;
 }
 
-#xeggdtkunl .gt_font_bold {
+#cvicxoxtfo .gt_font_bold {
   font-weight: bold;
 }
 
-#xeggdtkunl .gt_font_italic {
+#cvicxoxtfo .gt_font_italic {
   font-style: italic;
 }
 
-#xeggdtkunl .gt_super {
+#cvicxoxtfo .gt_super {
   font-size: 65%;
 }
 
-#xeggdtkunl .gt_footnote_marks {
+#cvicxoxtfo .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#xeggdtkunl .gt_asterisk {
+#cvicxoxtfo .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#xeggdtkunl .gt_indent_1 {
+#cvicxoxtfo .gt_indent_1 {
   text-indent: 5px;
 }
 
-#xeggdtkunl .gt_indent_2 {
+#cvicxoxtfo .gt_indent_2 {
   text-indent: 10px;
 }
 
-#xeggdtkunl .gt_indent_3 {
+#cvicxoxtfo .gt_indent_3 {
   text-indent: 15px;
 }
 
-#xeggdtkunl .gt_indent_4 {
+#cvicxoxtfo .gt_indent_4 {
   text-indent: 20px;
 }
 
-#xeggdtkunl .gt_indent_5 {
+#cvicxoxtfo .gt_indent_5 {
   text-indent: 25px;
 }
 
-#xeggdtkunl .katex-display {
+#cvicxoxtfo .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#xeggdtkunl div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#cvicxoxtfo div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1769,6 +1811,20 @@ Khushi Kumari
 </div>
 </div>
 </div>
+<aside class="notes">
+<p>The first thing I want to do is give the table some context.</p>
+<p>Using tab_header, we can specify a title and subtitle. This helps the reader to immediately know what the table is telling them.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="renaming-columns" class="slide level2 smaller">
 <h2>Renaming columns</h2>
@@ -1784,32 +1840,32 @@ Khushi Kumari
 <span id="cb4-7"><a href=""></a>  <span class="fu">cols_label</span>(</span>
 <span id="cb4-8"><a href=""></a>    <span class="at">city =</span> <span class="st">"Market"</span>,</span>
 <span id="cb4-9"><a href=""></a>    <span class="at">total_sales =</span> <span class="st">"Total Sales"</span>,</span>
-<span id="cb4-10"><a href=""></a>    <span class="at">avg_sales =</span> <span class="st">"Monthly Sales"</span>,</span>
+<span id="cb4-10"><a href=""></a>    <span class="at">avg_sales =</span> <span class="st">"Avg. Monthly Sales"</span>,</span>
 <span id="cb4-11"><a href=""></a>    <span class="at">avg_price =</span> <span class="st">"Avg. Median Price"</span>,</span>
-<span id="cb4-12"><a href=""></a>    <span class="at">avg_inventory =</span> <span class="st">"Inventory"</span></span>
+<span id="cb4-12"><a href=""></a>    <span class="at">avg_inventory =</span> <span class="st">"Avg. Inventory"</span></span>
 <span id="cb4-13"><a href=""></a>  )</span>
 <span id="cb4-14"><a href=""></a></span>
 <span id="cb4-15"><a href=""></a>housing_table</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell fragment">
 <div class="cell-output-display">
-<div id="xvrglojkaf" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#xvrglojkaf table {
+<div id="tsdtrtxmte" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#tsdtrtxmte table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#xvrglojkaf thead, #xvrglojkaf tbody, #xvrglojkaf tfoot, #xvrglojkaf tr, #xvrglojkaf td, #xvrglojkaf th {
+#tsdtrtxmte thead, #tsdtrtxmte tbody, #tsdtrtxmte tfoot, #tsdtrtxmte tr, #tsdtrtxmte td, #tsdtrtxmte th {
   border-style: none;
 }
 
-#xvrglojkaf p {
+#tsdtrtxmte p {
   margin: 0;
   padding: 0;
 }
 
-#xvrglojkaf .gt_table {
+#tsdtrtxmte .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1835,12 +1891,12 @@ Khushi Kumari
   border-left-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_caption {
+#tsdtrtxmte .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#xvrglojkaf .gt_title {
+#tsdtrtxmte .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1852,7 +1908,7 @@ Khushi Kumari
   border-bottom-width: 0;
 }
 
-#xvrglojkaf .gt_subtitle {
+#tsdtrtxmte .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1864,7 +1920,7 @@ Khushi Kumari
   border-top-width: 0;
 }
 
-#xvrglojkaf .gt_heading {
+#tsdtrtxmte .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1876,13 +1932,13 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_bottom_border {
+#tsdtrtxmte .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_col_headings {
+#tsdtrtxmte .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1897,7 +1953,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_col_heading {
+#tsdtrtxmte .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1917,7 +1973,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#xvrglojkaf .gt_column_spanner_outer {
+#tsdtrtxmte .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1929,15 +1985,15 @@ Khushi Kumari
   padding-right: 4px;
 }
 
-#xvrglojkaf .gt_column_spanner_outer:first-child {
+#tsdtrtxmte .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#xvrglojkaf .gt_column_spanner_outer:last-child {
+#tsdtrtxmte .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#xvrglojkaf .gt_column_spanner {
+#tsdtrtxmte .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1949,11 +2005,11 @@ Khushi Kumari
   width: 100%;
 }
 
-#xvrglojkaf .gt_spanner_row {
+#tsdtrtxmte .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#xvrglojkaf .gt_group_heading {
+#tsdtrtxmte .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1979,7 +2035,7 @@ Khushi Kumari
   text-align: left;
 }
 
-#xvrglojkaf .gt_empty_group_heading {
+#tsdtrtxmte .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1994,15 +2050,15 @@ Khushi Kumari
   vertical-align: middle;
 }
 
-#xvrglojkaf .gt_from_md > :first-child {
+#tsdtrtxmte .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#xvrglojkaf .gt_from_md > :last-child {
+#tsdtrtxmte .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#xvrglojkaf .gt_row {
+#tsdtrtxmte .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2021,7 +2077,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#xvrglojkaf .gt_stub {
+#tsdtrtxmte .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2034,7 +2090,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xvrglojkaf .gt_stub_row_group {
+#tsdtrtxmte .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2048,15 +2104,15 @@ Khushi Kumari
   vertical-align: top;
 }
 
-#xvrglojkaf .gt_row_group_first td {
+#tsdtrtxmte .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#xvrglojkaf .gt_row_group_first th {
+#tsdtrtxmte .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#xvrglojkaf .gt_summary_row {
+#tsdtrtxmte .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2066,16 +2122,16 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xvrglojkaf .gt_first_summary_row {
+#tsdtrtxmte .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_first_summary_row.thick {
+#tsdtrtxmte .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#xvrglojkaf .gt_last_summary_row {
+#tsdtrtxmte .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2085,7 +2141,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_grand_summary_row {
+#tsdtrtxmte .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2095,7 +2151,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xvrglojkaf .gt_first_grand_summary_row {
+#tsdtrtxmte .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2105,7 +2161,7 @@ Khushi Kumari
   border-top-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_last_grand_summary_row_top {
+#tsdtrtxmte .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2115,11 +2171,11 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_striped {
+#tsdtrtxmte .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#xvrglojkaf .gt_table_body {
+#tsdtrtxmte .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2128,7 +2184,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_footnotes {
+#tsdtrtxmte .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2142,7 +2198,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_footnote {
+#tsdtrtxmte .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2151,7 +2207,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xvrglojkaf .gt_sourcenotes {
+#tsdtrtxmte .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2165,7 +2221,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#xvrglojkaf .gt_sourcenote {
+#tsdtrtxmte .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2173,72 +2229,72 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#xvrglojkaf .gt_left {
+#tsdtrtxmte .gt_left {
   text-align: left;
 }
 
-#xvrglojkaf .gt_center {
+#tsdtrtxmte .gt_center {
   text-align: center;
 }
 
-#xvrglojkaf .gt_right {
+#tsdtrtxmte .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#xvrglojkaf .gt_font_normal {
+#tsdtrtxmte .gt_font_normal {
   font-weight: normal;
 }
 
-#xvrglojkaf .gt_font_bold {
+#tsdtrtxmte .gt_font_bold {
   font-weight: bold;
 }
 
-#xvrglojkaf .gt_font_italic {
+#tsdtrtxmte .gt_font_italic {
   font-style: italic;
 }
 
-#xvrglojkaf .gt_super {
+#tsdtrtxmte .gt_super {
   font-size: 65%;
 }
 
-#xvrglojkaf .gt_footnote_marks {
+#tsdtrtxmte .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#xvrglojkaf .gt_asterisk {
+#tsdtrtxmte .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#xvrglojkaf .gt_indent_1 {
+#tsdtrtxmte .gt_indent_1 {
   text-indent: 5px;
 }
 
-#xvrglojkaf .gt_indent_2 {
+#tsdtrtxmte .gt_indent_2 {
   text-indent: 10px;
 }
 
-#xvrglojkaf .gt_indent_3 {
+#tsdtrtxmte .gt_indent_3 {
   text-indent: 15px;
 }
 
-#xvrglojkaf .gt_indent_4 {
+#tsdtrtxmte .gt_indent_4 {
   text-indent: 20px;
 }
 
-#xvrglojkaf .gt_indent_5 {
+#tsdtrtxmte .gt_indent_5 {
   text-indent: 25px;
 }
 
-#xvrglojkaf .katex-display {
+#tsdtrtxmte .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#xvrglojkaf div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#tsdtrtxmte div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2254,9 +2310,9 @@ Khushi Kumari
 <tr class="gt_col_headings header">
 <th id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
 <th id="total_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Total Sales</th>
-<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Monthly Sales</th>
+<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Monthly Sales</th>
 <th id="avg_price" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Median Price</th>
-<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Inventory</th>
+<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Inventory</th>
 </tr>
 </thead>
 <tbody class="gt_table_body">
@@ -2302,6 +2358,19 @@ Khushi Kumari
 </div>
 </div>
 </div>
+<aside class="notes">
+<p>Here, I have used cols_label() to rename the displayed column headings without changing the actual variable names in the dataset. We write the original column name on left and new label we want to display on the right.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="formatting-values" class="slide level2 smaller">
 <h2>Formatting values</h2>
@@ -2327,23 +2396,23 @@ Khushi Kumari
 </div>
 <div class="cell fragment">
 <div class="cell-output-display">
-<div id="vhufbvowmg" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#vhufbvowmg table {
+<div id="jclcfkkids" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#jclcfkkids table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#vhufbvowmg thead, #vhufbvowmg tbody, #vhufbvowmg tfoot, #vhufbvowmg tr, #vhufbvowmg td, #vhufbvowmg th {
+#jclcfkkids thead, #jclcfkkids tbody, #jclcfkkids tfoot, #jclcfkkids tr, #jclcfkkids td, #jclcfkkids th {
   border-style: none;
 }
 
-#vhufbvowmg p {
+#jclcfkkids p {
   margin: 0;
   padding: 0;
 }
 
-#vhufbvowmg .gt_table {
+#jclcfkkids .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2369,12 +2438,12 @@ Khushi Kumari
   border-left-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_caption {
+#jclcfkkids .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#vhufbvowmg .gt_title {
+#jclcfkkids .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2386,7 +2455,7 @@ Khushi Kumari
   border-bottom-width: 0;
 }
 
-#vhufbvowmg .gt_subtitle {
+#jclcfkkids .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2398,7 +2467,7 @@ Khushi Kumari
   border-top-width: 0;
 }
 
-#vhufbvowmg .gt_heading {
+#jclcfkkids .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2410,13 +2479,13 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_bottom_border {
+#jclcfkkids .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_col_headings {
+#jclcfkkids .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2431,7 +2500,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_col_heading {
+#jclcfkkids .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2451,7 +2520,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#vhufbvowmg .gt_column_spanner_outer {
+#jclcfkkids .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2463,15 +2532,15 @@ Khushi Kumari
   padding-right: 4px;
 }
 
-#vhufbvowmg .gt_column_spanner_outer:first-child {
+#jclcfkkids .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#vhufbvowmg .gt_column_spanner_outer:last-child {
+#jclcfkkids .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#vhufbvowmg .gt_column_spanner {
+#jclcfkkids .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2483,11 +2552,11 @@ Khushi Kumari
   width: 100%;
 }
 
-#vhufbvowmg .gt_spanner_row {
+#jclcfkkids .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#vhufbvowmg .gt_group_heading {
+#jclcfkkids .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2513,7 +2582,7 @@ Khushi Kumari
   text-align: left;
 }
 
-#vhufbvowmg .gt_empty_group_heading {
+#jclcfkkids .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2528,15 +2597,15 @@ Khushi Kumari
   vertical-align: middle;
 }
 
-#vhufbvowmg .gt_from_md > :first-child {
+#jclcfkkids .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#vhufbvowmg .gt_from_md > :last-child {
+#jclcfkkids .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#vhufbvowmg .gt_row {
+#jclcfkkids .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2555,7 +2624,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#vhufbvowmg .gt_stub {
+#jclcfkkids .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2568,7 +2637,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vhufbvowmg .gt_stub_row_group {
+#jclcfkkids .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2582,15 +2651,15 @@ Khushi Kumari
   vertical-align: top;
 }
 
-#vhufbvowmg .gt_row_group_first td {
+#jclcfkkids .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#vhufbvowmg .gt_row_group_first th {
+#jclcfkkids .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#vhufbvowmg .gt_summary_row {
+#jclcfkkids .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2600,16 +2669,16 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vhufbvowmg .gt_first_summary_row {
+#jclcfkkids .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_first_summary_row.thick {
+#jclcfkkids .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#vhufbvowmg .gt_last_summary_row {
+#jclcfkkids .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2619,7 +2688,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_grand_summary_row {
+#jclcfkkids .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2629,7 +2698,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vhufbvowmg .gt_first_grand_summary_row {
+#jclcfkkids .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2639,7 +2708,7 @@ Khushi Kumari
   border-top-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_last_grand_summary_row_top {
+#jclcfkkids .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2649,11 +2718,11 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_striped {
+#jclcfkkids .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#vhufbvowmg .gt_table_body {
+#jclcfkkids .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2662,7 +2731,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_footnotes {
+#jclcfkkids .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2676,7 +2745,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_footnote {
+#jclcfkkids .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2685,7 +2754,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vhufbvowmg .gt_sourcenotes {
+#jclcfkkids .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2699,7 +2768,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#vhufbvowmg .gt_sourcenote {
+#jclcfkkids .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2707,72 +2776,72 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vhufbvowmg .gt_left {
+#jclcfkkids .gt_left {
   text-align: left;
 }
 
-#vhufbvowmg .gt_center {
+#jclcfkkids .gt_center {
   text-align: center;
 }
 
-#vhufbvowmg .gt_right {
+#jclcfkkids .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#vhufbvowmg .gt_font_normal {
+#jclcfkkids .gt_font_normal {
   font-weight: normal;
 }
 
-#vhufbvowmg .gt_font_bold {
+#jclcfkkids .gt_font_bold {
   font-weight: bold;
 }
 
-#vhufbvowmg .gt_font_italic {
+#jclcfkkids .gt_font_italic {
   font-style: italic;
 }
 
-#vhufbvowmg .gt_super {
+#jclcfkkids .gt_super {
   font-size: 65%;
 }
 
-#vhufbvowmg .gt_footnote_marks {
+#jclcfkkids .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#vhufbvowmg .gt_asterisk {
+#jclcfkkids .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#vhufbvowmg .gt_indent_1 {
+#jclcfkkids .gt_indent_1 {
   text-indent: 5px;
 }
 
-#vhufbvowmg .gt_indent_2 {
+#jclcfkkids .gt_indent_2 {
   text-indent: 10px;
 }
 
-#vhufbvowmg .gt_indent_3 {
+#jclcfkkids .gt_indent_3 {
   text-indent: 15px;
 }
 
-#vhufbvowmg .gt_indent_4 {
+#jclcfkkids .gt_indent_4 {
   text-indent: 20px;
 }
 
-#vhufbvowmg .gt_indent_5 {
+#jclcfkkids .gt_indent_5 {
   text-indent: 25px;
 }
 
-#vhufbvowmg .katex-display {
+#jclcfkkids .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#vhufbvowmg div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#jclcfkkids div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2788,9 +2857,9 @@ Khushi Kumari
 <tr class="gt_col_headings header">
 <th id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
 <th id="total_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Total Sales</th>
-<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Monthly Sales</th>
+<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Monthly Sales</th>
 <th id="avg_price" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Median Price</th>
-<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Inventory</th>
+<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Inventory</th>
 </tr>
 </thead>
 <tbody class="gt_table_body">
@@ -2836,12 +2905,27 @@ Khushi Kumari
 </div>
 </div>
 </div>
+<aside class="notes">
+<p>With fmt_number, I am removing unnecessary decimal places from the sales columns and keeping one decimal place for average inventory.</p>
+<p>With fmt_currency, I am displaying housing prices as dollar amounts.</p>
+<p>This is only matters how the data is presented.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="organizing-information" class="slide level2 smaller">
 <h2>Organizing information</h2>
 <p><code>tab_spanner()</code> groups related columns under a common heading.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6" data-code-line-numbers="|2-5|6-9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href=""></a>formatted_table <span class="sc">|&gt;</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6" data-code-line-numbers="|2-5|6-9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href=""></a>grouped_table <span class="ot">&lt;-</span> formatted_table <span class="sc">|&gt;</span></span>
 <span id="cb6-2"><a href=""></a>  <span class="fu">tab_spanner</span>(</span>
 <span id="cb6-3"><a href=""></a>    <span class="at">label =</span> <span class="st">"Sales Activity"</span>,</span>
 <span id="cb6-4"><a href=""></a>    <span class="at">columns =</span> <span class="fu">c</span>(total_sales, avg_sales)</span>
@@ -2849,27 +2933,29 @@ Khushi Kumari
 <span id="cb6-6"><a href=""></a>  <span class="fu">tab_spanner</span>(</span>
 <span id="cb6-7"><a href=""></a>    <span class="at">label =</span> <span class="st">"Market Indicators"</span>,</span>
 <span id="cb6-8"><a href=""></a>    <span class="at">columns =</span> <span class="fu">c</span>(avg_price, avg_inventory)</span>
-<span id="cb6-9"><a href=""></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb6-9"><a href=""></a>  )</span>
+<span id="cb6-10"><a href=""></a></span>
+<span id="cb6-11"><a href=""></a>grouped_table</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell fragment">
 <div class="cell-output-display">
-<div id="vkqhwmeeaa" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#vkqhwmeeaa table {
+<div id="paadzfiwdw" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#paadzfiwdw table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#vkqhwmeeaa thead, #vkqhwmeeaa tbody, #vkqhwmeeaa tfoot, #vkqhwmeeaa tr, #vkqhwmeeaa td, #vkqhwmeeaa th {
+#paadzfiwdw thead, #paadzfiwdw tbody, #paadzfiwdw tfoot, #paadzfiwdw tr, #paadzfiwdw td, #paadzfiwdw th {
   border-style: none;
 }
 
-#vkqhwmeeaa p {
+#paadzfiwdw p {
   margin: 0;
   padding: 0;
 }
 
-#vkqhwmeeaa .gt_table {
+#paadzfiwdw .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2895,12 +2981,12 @@ Khushi Kumari
   border-left-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_caption {
+#paadzfiwdw .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#vkqhwmeeaa .gt_title {
+#paadzfiwdw .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2912,7 +2998,7 @@ Khushi Kumari
   border-bottom-width: 0;
 }
 
-#vkqhwmeeaa .gt_subtitle {
+#paadzfiwdw .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2924,7 +3010,7 @@ Khushi Kumari
   border-top-width: 0;
 }
 
-#vkqhwmeeaa .gt_heading {
+#paadzfiwdw .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2936,13 +3022,13 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_bottom_border {
+#paadzfiwdw .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_col_headings {
+#paadzfiwdw .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2957,7 +3043,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_col_heading {
+#paadzfiwdw .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2977,7 +3063,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#vkqhwmeeaa .gt_column_spanner_outer {
+#paadzfiwdw .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2989,15 +3075,15 @@ Khushi Kumari
   padding-right: 4px;
 }
 
-#vkqhwmeeaa .gt_column_spanner_outer:first-child {
+#paadzfiwdw .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#vkqhwmeeaa .gt_column_spanner_outer:last-child {
+#paadzfiwdw .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#vkqhwmeeaa .gt_column_spanner {
+#paadzfiwdw .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3009,11 +3095,11 @@ Khushi Kumari
   width: 100%;
 }
 
-#vkqhwmeeaa .gt_spanner_row {
+#paadzfiwdw .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#vkqhwmeeaa .gt_group_heading {
+#paadzfiwdw .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3039,7 +3125,7 @@ Khushi Kumari
   text-align: left;
 }
 
-#vkqhwmeeaa .gt_empty_group_heading {
+#paadzfiwdw .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3054,15 +3140,15 @@ Khushi Kumari
   vertical-align: middle;
 }
 
-#vkqhwmeeaa .gt_from_md > :first-child {
+#paadzfiwdw .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#vkqhwmeeaa .gt_from_md > :last-child {
+#paadzfiwdw .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#vkqhwmeeaa .gt_row {
+#paadzfiwdw .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3081,7 +3167,7 @@ Khushi Kumari
   overflow-x: hidden;
 }
 
-#vkqhwmeeaa .gt_stub {
+#paadzfiwdw .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3094,7 +3180,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vkqhwmeeaa .gt_stub_row_group {
+#paadzfiwdw .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3108,15 +3194,15 @@ Khushi Kumari
   vertical-align: top;
 }
 
-#vkqhwmeeaa .gt_row_group_first td {
+#paadzfiwdw .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#vkqhwmeeaa .gt_row_group_first th {
+#paadzfiwdw .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#vkqhwmeeaa .gt_summary_row {
+#paadzfiwdw .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3126,16 +3212,16 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vkqhwmeeaa .gt_first_summary_row {
+#paadzfiwdw .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_first_summary_row.thick {
+#paadzfiwdw .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#vkqhwmeeaa .gt_last_summary_row {
+#paadzfiwdw .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3145,7 +3231,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_grand_summary_row {
+#paadzfiwdw .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3155,7 +3241,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vkqhwmeeaa .gt_first_grand_summary_row {
+#paadzfiwdw .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3165,7 +3251,7 @@ Khushi Kumari
   border-top-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_last_grand_summary_row_top {
+#paadzfiwdw .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3175,11 +3261,11 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_striped {
+#paadzfiwdw .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#vkqhwmeeaa .gt_table_body {
+#paadzfiwdw .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3188,7 +3274,7 @@ Khushi Kumari
   border-bottom-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_footnotes {
+#paadzfiwdw .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3202,7 +3288,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_footnote {
+#paadzfiwdw .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3211,7 +3297,7 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vkqhwmeeaa .gt_sourcenotes {
+#paadzfiwdw .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3225,7 +3311,7 @@ Khushi Kumari
   border-right-color: #D3D3D3;
 }
 
-#vkqhwmeeaa .gt_sourcenote {
+#paadzfiwdw .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -3233,72 +3319,72 @@ Khushi Kumari
   padding-right: 5px;
 }
 
-#vkqhwmeeaa .gt_left {
+#paadzfiwdw .gt_left {
   text-align: left;
 }
 
-#vkqhwmeeaa .gt_center {
+#paadzfiwdw .gt_center {
   text-align: center;
 }
 
-#vkqhwmeeaa .gt_right {
+#paadzfiwdw .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#vkqhwmeeaa .gt_font_normal {
+#paadzfiwdw .gt_font_normal {
   font-weight: normal;
 }
 
-#vkqhwmeeaa .gt_font_bold {
+#paadzfiwdw .gt_font_bold {
   font-weight: bold;
 }
 
-#vkqhwmeeaa .gt_font_italic {
+#paadzfiwdw .gt_font_italic {
   font-style: italic;
 }
 
-#vkqhwmeeaa .gt_super {
+#paadzfiwdw .gt_super {
   font-size: 65%;
 }
 
-#vkqhwmeeaa .gt_footnote_marks {
+#paadzfiwdw .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#vkqhwmeeaa .gt_asterisk {
+#paadzfiwdw .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#vkqhwmeeaa .gt_indent_1 {
+#paadzfiwdw .gt_indent_1 {
   text-indent: 5px;
 }
 
-#vkqhwmeeaa .gt_indent_2 {
+#paadzfiwdw .gt_indent_2 {
   text-indent: 10px;
 }
 
-#vkqhwmeeaa .gt_indent_3 {
+#paadzfiwdw .gt_indent_3 {
   text-indent: 15px;
 }
 
-#vkqhwmeeaa .gt_indent_4 {
+#paadzfiwdw .gt_indent_4 {
   text-indent: 20px;
 }
 
-#vkqhwmeeaa .gt_indent_5 {
+#paadzfiwdw .gt_indent_5 {
   text-indent: 25px;
 }
 
-#vkqhwmeeaa .katex-display {
+#paadzfiwdw .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#vkqhwmeeaa div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#paadzfiwdw div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -3329,9 +3415,9 @@ Market Indicators
 </tr>
 <tr class="gt_col_headings even">
 <th id="total_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Total Sales</th>
-<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Monthly Sales</th>
+<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Monthly Sales</th>
 <th id="avg_price" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Median Price</th>
-<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Inventory</th>
+<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Inventory</th>
 </tr>
 </thead>
 <tbody class="gt_table_body">
@@ -3376,12 +3462,26 @@ Market Indicators
 </div>
 </div>
 </div>
+<aside class="notes">
+<p>Using tab_spanner, I can also group these columns under a shared heading.</p>
+<p>Here, I grouped total and average monthly sales under Sales Activity, and price and inventory under Market Indicators.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="adding-colors" class="slide level2 smaller">
 <h2>Adding colors</h2>
 <p><code>data_color()</code> applies colors based on the values in a column.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7" data-code-line-numbers="2-5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href=""></a>colored_table <span class="ot">&lt;-</span> formatted_table <span class="sc">|&gt;</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7" data-code-line-numbers="2-5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href=""></a>colored_table <span class="ot">&lt;-</span> grouped_table <span class="sc">|&gt;</span></span>
 <span id="cb7-2"><a href=""></a>  <span class="fu">data_color</span>(</span>
 <span id="cb7-3"><a href=""></a>    <span class="at">columns =</span> avg_price,</span>
 <span id="cb7-4"><a href=""></a>    <span class="at">palette =</span> <span class="fu">c</span>(<span class="st">"#E0F2F1"</span>, <span class="st">"#00897B"</span>)</span>
@@ -3391,23 +3491,23 @@ Market Indicators
 </div>
 <div class="cell fragment">
 <div class="cell-output-display">
-<div id="ytxhgkeqsf" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#ytxhgkeqsf table {
+<div id="igsyeilrzm" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#igsyeilrzm table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#ytxhgkeqsf thead, #ytxhgkeqsf tbody, #ytxhgkeqsf tfoot, #ytxhgkeqsf tr, #ytxhgkeqsf td, #ytxhgkeqsf th {
+#igsyeilrzm thead, #igsyeilrzm tbody, #igsyeilrzm tfoot, #igsyeilrzm tr, #igsyeilrzm td, #igsyeilrzm th {
   border-style: none;
 }
 
-#ytxhgkeqsf p {
+#igsyeilrzm p {
   margin: 0;
   padding: 0;
 }
 
-#ytxhgkeqsf .gt_table {
+#igsyeilrzm .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3433,12 +3533,12 @@ Market Indicators
   border-left-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_caption {
+#igsyeilrzm .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#ytxhgkeqsf .gt_title {
+#igsyeilrzm .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3450,7 +3550,7 @@ Market Indicators
   border-bottom-width: 0;
 }
 
-#ytxhgkeqsf .gt_subtitle {
+#igsyeilrzm .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3462,7 +3562,7 @@ Market Indicators
   border-top-width: 0;
 }
 
-#ytxhgkeqsf .gt_heading {
+#igsyeilrzm .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3474,13 +3574,13 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_bottom_border {
+#igsyeilrzm .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_col_headings {
+#igsyeilrzm .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3495,7 +3595,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_col_heading {
+#igsyeilrzm .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3515,7 +3615,7 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#ytxhgkeqsf .gt_column_spanner_outer {
+#igsyeilrzm .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3527,15 +3627,15 @@ Market Indicators
   padding-right: 4px;
 }
 
-#ytxhgkeqsf .gt_column_spanner_outer:first-child {
+#igsyeilrzm .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#ytxhgkeqsf .gt_column_spanner_outer:last-child {
+#igsyeilrzm .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#ytxhgkeqsf .gt_column_spanner {
+#igsyeilrzm .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3547,11 +3647,11 @@ Market Indicators
   width: 100%;
 }
 
-#ytxhgkeqsf .gt_spanner_row {
+#igsyeilrzm .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#ytxhgkeqsf .gt_group_heading {
+#igsyeilrzm .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3577,7 +3677,7 @@ Market Indicators
   text-align: left;
 }
 
-#ytxhgkeqsf .gt_empty_group_heading {
+#igsyeilrzm .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3592,15 +3692,15 @@ Market Indicators
   vertical-align: middle;
 }
 
-#ytxhgkeqsf .gt_from_md > :first-child {
+#igsyeilrzm .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#ytxhgkeqsf .gt_from_md > :last-child {
+#igsyeilrzm .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#ytxhgkeqsf .gt_row {
+#igsyeilrzm .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3619,7 +3719,7 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#ytxhgkeqsf .gt_stub {
+#igsyeilrzm .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3632,7 +3732,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#ytxhgkeqsf .gt_stub_row_group {
+#igsyeilrzm .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3646,15 +3746,15 @@ Market Indicators
   vertical-align: top;
 }
 
-#ytxhgkeqsf .gt_row_group_first td {
+#igsyeilrzm .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#ytxhgkeqsf .gt_row_group_first th {
+#igsyeilrzm .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#ytxhgkeqsf .gt_summary_row {
+#igsyeilrzm .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3664,16 +3764,16 @@ Market Indicators
   padding-right: 5px;
 }
 
-#ytxhgkeqsf .gt_first_summary_row {
+#igsyeilrzm .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_first_summary_row.thick {
+#igsyeilrzm .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#ytxhgkeqsf .gt_last_summary_row {
+#igsyeilrzm .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3683,7 +3783,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_grand_summary_row {
+#igsyeilrzm .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3693,7 +3793,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#ytxhgkeqsf .gt_first_grand_summary_row {
+#igsyeilrzm .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3703,7 +3803,7 @@ Market Indicators
   border-top-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_last_grand_summary_row_top {
+#igsyeilrzm .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3713,11 +3813,11 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_striped {
+#igsyeilrzm .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#ytxhgkeqsf .gt_table_body {
+#igsyeilrzm .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3726,7 +3826,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_footnotes {
+#igsyeilrzm .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3740,7 +3840,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_footnote {
+#igsyeilrzm .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3749,7 +3849,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#ytxhgkeqsf .gt_sourcenotes {
+#igsyeilrzm .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3763,7 +3863,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#ytxhgkeqsf .gt_sourcenote {
+#igsyeilrzm .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -3771,77 +3871,84 @@ Market Indicators
   padding-right: 5px;
 }
 
-#ytxhgkeqsf .gt_left {
+#igsyeilrzm .gt_left {
   text-align: left;
 }
 
-#ytxhgkeqsf .gt_center {
+#igsyeilrzm .gt_center {
   text-align: center;
 }
 
-#ytxhgkeqsf .gt_right {
+#igsyeilrzm .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#ytxhgkeqsf .gt_font_normal {
+#igsyeilrzm .gt_font_normal {
   font-weight: normal;
 }
 
-#ytxhgkeqsf .gt_font_bold {
+#igsyeilrzm .gt_font_bold {
   font-weight: bold;
 }
 
-#ytxhgkeqsf .gt_font_italic {
+#igsyeilrzm .gt_font_italic {
   font-style: italic;
 }
 
-#ytxhgkeqsf .gt_super {
+#igsyeilrzm .gt_super {
   font-size: 65%;
 }
 
-#ytxhgkeqsf .gt_footnote_marks {
+#igsyeilrzm .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#ytxhgkeqsf .gt_asterisk {
+#igsyeilrzm .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#ytxhgkeqsf .gt_indent_1 {
+#igsyeilrzm .gt_indent_1 {
   text-indent: 5px;
 }
 
-#ytxhgkeqsf .gt_indent_2 {
+#igsyeilrzm .gt_indent_2 {
   text-indent: 10px;
 }
 
-#ytxhgkeqsf .gt_indent_3 {
+#igsyeilrzm .gt_indent_3 {
   text-indent: 15px;
 }
 
-#ytxhgkeqsf .gt_indent_4 {
+#igsyeilrzm .gt_indent_4 {
   text-indent: 20px;
 }
 
-#ytxhgkeqsf .gt_indent_5 {
+#igsyeilrzm .gt_indent_5 {
   text-indent: 25px;
 }
 
-#ytxhgkeqsf .katex-display {
+#igsyeilrzm .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#ytxhgkeqsf div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#igsyeilrzm div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
 
 <table class="gt_table caption-top" data-quarto-bootstrap="false">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="gt_heading header">
 <td colspan="5" class="gt_heading gt_title gt_font_normal">Texas Housing Market</td>
@@ -3849,12 +3956,20 @@ Market Indicators
 <tr class="gt_heading even">
 <td colspan="5" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border">Top five markets by total sales</td>
 </tr>
-<tr class="gt_col_headings header">
-<th id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<tr class="gt_col_headings gt_spanner_row header">
+<th rowspan="2" id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<th colspan="2" id="Sales-Activity" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Sales Activity
+</div></th>
+<th colspan="2" id="Market-Indicators" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Market Indicators
+</div></th>
+</tr>
+<tr class="gt_col_headings even">
 <th id="total_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Total Sales</th>
-<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Monthly Sales</th>
+<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Monthly Sales</th>
 <th id="avg_price" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Median Price</th>
-<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Inventory</th>
+<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Inventory</th>
 </tr>
 </thead>
 <tbody class="gt_table_body">
@@ -3900,6 +4015,19 @@ Market Indicators
 </div>
 </div>
 <p>Darker colors represent higher housing prices.</p>
+<aside class="notes">
+<p>Here, I have used data_color() to color specific columns, using the columns argument to select the columns and palette to specify the colors I want to use.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="highlighting-important-values" class="slide level2 smaller">
 <h2>Highlighting important values</h2>
@@ -3907,7 +4035,7 @@ Market Indicators
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8" data-code-line-numbers="|2|3|4-7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href=""></a>highlighted_table <span class="ot">&lt;-</span> colored_table <span class="sc">|&gt;</span></span>
 <span id="cb8-2"><a href=""></a>  <span class="fu">tab_style</span>(</span>
-<span id="cb8-3"><a href=""></a>    <span class="at">style =</span> <span class="fu">cell_fill</span>(<span class="at">color =</span> <span class="st">"red"</span>),</span>
+<span id="cb8-3"><a href=""></a>    <span class="at">style =</span> <span class="fu">cell_fill</span>(<span class="at">color =</span> <span class="st">"#d13e2c"</span>),</span>
 <span id="cb8-4"><a href=""></a>    <span class="at">locations =</span> <span class="fu">cells_body</span>(</span>
 <span id="cb8-5"><a href=""></a>      <span class="at">columns =</span> total_sales,</span>
 <span id="cb8-6"><a href=""></a>      <span class="at">rows =</span> total_sales <span class="sc">==</span> <span class="fu">max</span>(total_sales)</span>
@@ -3918,23 +4046,23 @@ Market Indicators
 </div>
 <div class="cell fragment">
 <div class="cell-output-display">
-<div id="rlleaqrfis" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#rlleaqrfis table {
+<div id="ysppeivxqc" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ysppeivxqc table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#rlleaqrfis thead, #rlleaqrfis tbody, #rlleaqrfis tfoot, #rlleaqrfis tr, #rlleaqrfis td, #rlleaqrfis th {
+#ysppeivxqc thead, #ysppeivxqc tbody, #ysppeivxqc tfoot, #ysppeivxqc tr, #ysppeivxqc td, #ysppeivxqc th {
   border-style: none;
 }
 
-#rlleaqrfis p {
+#ysppeivxqc p {
   margin: 0;
   padding: 0;
 }
 
-#rlleaqrfis .gt_table {
+#ysppeivxqc .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3960,12 +4088,12 @@ Market Indicators
   border-left-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_caption {
+#ysppeivxqc .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#rlleaqrfis .gt_title {
+#ysppeivxqc .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3977,7 +4105,7 @@ Market Indicators
   border-bottom-width: 0;
 }
 
-#rlleaqrfis .gt_subtitle {
+#ysppeivxqc .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3989,7 +4117,7 @@ Market Indicators
   border-top-width: 0;
 }
 
-#rlleaqrfis .gt_heading {
+#ysppeivxqc .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -4001,13 +4129,13 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_bottom_border {
+#ysppeivxqc .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_col_headings {
+#ysppeivxqc .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4022,7 +4150,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_col_heading {
+#ysppeivxqc .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4042,7 +4170,7 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#rlleaqrfis .gt_column_spanner_outer {
+#ysppeivxqc .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4054,15 +4182,15 @@ Market Indicators
   padding-right: 4px;
 }
 
-#rlleaqrfis .gt_column_spanner_outer:first-child {
+#ysppeivxqc .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#rlleaqrfis .gt_column_spanner_outer:last-child {
+#ysppeivxqc .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#rlleaqrfis .gt_column_spanner {
+#ysppeivxqc .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -4074,11 +4202,11 @@ Market Indicators
   width: 100%;
 }
 
-#rlleaqrfis .gt_spanner_row {
+#ysppeivxqc .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#rlleaqrfis .gt_group_heading {
+#ysppeivxqc .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4104,7 +4232,7 @@ Market Indicators
   text-align: left;
 }
 
-#rlleaqrfis .gt_empty_group_heading {
+#ysppeivxqc .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -4119,15 +4247,15 @@ Market Indicators
   vertical-align: middle;
 }
 
-#rlleaqrfis .gt_from_md > :first-child {
+#ysppeivxqc .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#rlleaqrfis .gt_from_md > :last-child {
+#ysppeivxqc .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#rlleaqrfis .gt_row {
+#ysppeivxqc .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4146,7 +4274,7 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#rlleaqrfis .gt_stub {
+#ysppeivxqc .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4159,7 +4287,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#rlleaqrfis .gt_stub_row_group {
+#ysppeivxqc .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4173,15 +4301,15 @@ Market Indicators
   vertical-align: top;
 }
 
-#rlleaqrfis .gt_row_group_first td {
+#ysppeivxqc .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#rlleaqrfis .gt_row_group_first th {
+#ysppeivxqc .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#rlleaqrfis .gt_summary_row {
+#ysppeivxqc .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4191,16 +4319,16 @@ Market Indicators
   padding-right: 5px;
 }
 
-#rlleaqrfis .gt_first_summary_row {
+#ysppeivxqc .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_first_summary_row.thick {
+#ysppeivxqc .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#rlleaqrfis .gt_last_summary_row {
+#ysppeivxqc .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4210,7 +4338,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_grand_summary_row {
+#ysppeivxqc .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4220,7 +4348,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#rlleaqrfis .gt_first_grand_summary_row {
+#ysppeivxqc .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4230,7 +4358,7 @@ Market Indicators
   border-top-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_last_grand_summary_row_top {
+#ysppeivxqc .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4240,11 +4368,11 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_striped {
+#ysppeivxqc .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#rlleaqrfis .gt_table_body {
+#ysppeivxqc .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4253,7 +4381,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_footnotes {
+#ysppeivxqc .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4267,7 +4395,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_footnote {
+#ysppeivxqc .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -4276,7 +4404,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#rlleaqrfis .gt_sourcenotes {
+#ysppeivxqc .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4290,7 +4418,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#rlleaqrfis .gt_sourcenote {
+#ysppeivxqc .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -4298,77 +4426,84 @@ Market Indicators
   padding-right: 5px;
 }
 
-#rlleaqrfis .gt_left {
+#ysppeivxqc .gt_left {
   text-align: left;
 }
 
-#rlleaqrfis .gt_center {
+#ysppeivxqc .gt_center {
   text-align: center;
 }
 
-#rlleaqrfis .gt_right {
+#ysppeivxqc .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#rlleaqrfis .gt_font_normal {
+#ysppeivxqc .gt_font_normal {
   font-weight: normal;
 }
 
-#rlleaqrfis .gt_font_bold {
+#ysppeivxqc .gt_font_bold {
   font-weight: bold;
 }
 
-#rlleaqrfis .gt_font_italic {
+#ysppeivxqc .gt_font_italic {
   font-style: italic;
 }
 
-#rlleaqrfis .gt_super {
+#ysppeivxqc .gt_super {
   font-size: 65%;
 }
 
-#rlleaqrfis .gt_footnote_marks {
+#ysppeivxqc .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#rlleaqrfis .gt_asterisk {
+#ysppeivxqc .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#rlleaqrfis .gt_indent_1 {
+#ysppeivxqc .gt_indent_1 {
   text-indent: 5px;
 }
 
-#rlleaqrfis .gt_indent_2 {
+#ysppeivxqc .gt_indent_2 {
   text-indent: 10px;
 }
 
-#rlleaqrfis .gt_indent_3 {
+#ysppeivxqc .gt_indent_3 {
   text-indent: 15px;
 }
 
-#rlleaqrfis .gt_indent_4 {
+#ysppeivxqc .gt_indent_4 {
   text-indent: 20px;
 }
 
-#rlleaqrfis .gt_indent_5 {
+#ysppeivxqc .gt_indent_5 {
   text-indent: 25px;
 }
 
-#rlleaqrfis .katex-display {
+#ysppeivxqc .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#rlleaqrfis div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ysppeivxqc div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
 
 <table class="gt_table caption-top" data-quarto-bootstrap="false">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="gt_heading header">
 <td colspan="5" class="gt_heading gt_title gt_font_normal">Texas Housing Market</td>
@@ -4376,18 +4511,26 @@ Market Indicators
 <tr class="gt_heading even">
 <td colspan="5" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border">Top five markets by total sales</td>
 </tr>
-<tr class="gt_col_headings header">
-<th id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<tr class="gt_col_headings gt_spanner_row header">
+<th rowspan="2" id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<th colspan="2" id="Sales-Activity" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Sales Activity
+</div></th>
+<th colspan="2" id="Market-Indicators" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Market Indicators
+</div></th>
+</tr>
+<tr class="gt_col_headings even">
 <th id="total_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Total Sales</th>
-<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Monthly Sales</th>
+<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Monthly Sales</th>
 <th id="avg_price" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Median Price</th>
-<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Inventory</th>
+<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Inventory</th>
 </tr>
 </thead>
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_left" headers="city">Houston</td>
-<td class="gt_row gt_right" headers="total_sales" style="background-color: #FF0000">1,043,999</td>
+<td class="gt_row gt_right" headers="total_sales" style="background-color: #D13E2C">1,043,999</td>
 <td class="gt_row gt_right" headers="avg_sales">5,583</td>
 <td class="gt_row gt_right" headers="avg_price" style="background-color: #BFDFDB; color: #000000">$149,780</td>
 <td class="gt_row gt_right" headers="avg_inventory">5.4</td>
@@ -4427,6 +4570,19 @@ Market Indicators
 </div>
 </div>
 <p>The market with the highest total sales is highlighted.</p>
+<aside class="notes">
+<p>Here, I have used tab_style() to highlight specific cells. The style argument specifies the red fill color, and the locations specifies which cells to highlight. for Columns and rows, I am selecting the cell with the highest total sales.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="customizing-appearance" class="slide level2 smaller">
 <h2>Customizing appearance</h2>
@@ -4434,8 +4590,8 @@ Market Indicators
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9" data-code-line-numbers="|3|4|5|6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href=""></a>styled_table <span class="ot">&lt;-</span> highlighted_table <span class="sc">|&gt;</span></span>
 <span id="cb9-2"><a href=""></a>  <span class="fu">tab_options</span>(</span>
-<span id="cb9-3"><a href=""></a>    <span class="at">heading.background.color =</span> <span class="st">"#DCEDEA"</span>,</span>
-<span id="cb9-4"><a href=""></a>    <span class="at">column_labels.background.color =</span> <span class="st">"#E8E8E8"</span>,</span>
+<span id="cb9-3"><a href=""></a>    <span class="at">heading.background.color =</span> <span class="st">"#003366"</span>,</span>
+<span id="cb9-4"><a href=""></a>    <span class="at">column_labels.background.color =</span> <span class="st">"#e3ddd0"</span>,</span>
 <span id="cb9-5"><a href=""></a>    <span class="at">table.font.size =</span> <span class="fu">px</span>(<span class="dv">20</span>),</span>
 <span id="cb9-6"><a href=""></a>    <span class="at">data_row.padding =</span> <span class="fu">px</span>(<span class="dv">8</span>)</span>
 <span id="cb9-7"><a href=""></a>  )</span>
@@ -4444,23 +4600,23 @@ Market Indicators
 </div>
 <div class="cell fragment">
 <div class="cell-output-display">
-<div id="irqckyhcja" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#irqckyhcja table {
+<div id="dybdrfvfrs" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#dybdrfvfrs table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#irqckyhcja thead, #irqckyhcja tbody, #irqckyhcja tfoot, #irqckyhcja tr, #irqckyhcja td, #irqckyhcja th {
+#dybdrfvfrs thead, #dybdrfvfrs tbody, #dybdrfvfrs tfoot, #dybdrfvfrs tr, #dybdrfvfrs td, #dybdrfvfrs th {
   border-style: none;
 }
 
-#irqckyhcja p {
+#dybdrfvfrs p {
   margin: 0;
   padding: 0;
 }
 
-#irqckyhcja .gt_table {
+#dybdrfvfrs .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -4486,13 +4642,13 @@ Market Indicators
   border-left-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_caption {
+#dybdrfvfrs .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#irqckyhcja .gt_title {
-  color: #333333;
+#dybdrfvfrs .gt_title {
+  color: #FFFFFF;
   font-size: 125%;
   font-weight: initial;
   padding-top: 4px;
@@ -4503,8 +4659,8 @@ Market Indicators
   border-bottom-width: 0;
 }
 
-#irqckyhcja .gt_subtitle {
-  color: #333333;
+#dybdrfvfrs .gt_subtitle {
+  color: #FFFFFF;
   font-size: 85%;
   font-weight: initial;
   padding-top: 3px;
@@ -4515,8 +4671,8 @@ Market Indicators
   border-top-width: 0;
 }
 
-#irqckyhcja .gt_heading {
-  background-color: #DCEDEA;
+#dybdrfvfrs .gt_heading {
+  background-color: #003366;
   text-align: center;
   border-bottom-color: #FFFFFF;
   border-left-style: none;
@@ -4527,13 +4683,13 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_bottom_border {
+#dybdrfvfrs .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_col_headings {
+#dybdrfvfrs .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4548,9 +4704,9 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_col_heading {
+#dybdrfvfrs .gt_col_heading {
   color: #333333;
-  background-color: #E8E8E8;
+  background-color: #E3DDD0;
   font-size: 100%;
   font-weight: normal;
   text-transform: inherit;
@@ -4568,9 +4724,9 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#irqckyhcja .gt_column_spanner_outer {
+#dybdrfvfrs .gt_column_spanner_outer {
   color: #333333;
-  background-color: #E8E8E8;
+  background-color: #E3DDD0;
   font-size: 100%;
   font-weight: normal;
   text-transform: inherit;
@@ -4580,15 +4736,15 @@ Market Indicators
   padding-right: 4px;
 }
 
-#irqckyhcja .gt_column_spanner_outer:first-child {
+#dybdrfvfrs .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#irqckyhcja .gt_column_spanner_outer:last-child {
+#dybdrfvfrs .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#irqckyhcja .gt_column_spanner {
+#dybdrfvfrs .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -4600,11 +4756,11 @@ Market Indicators
   width: 100%;
 }
 
-#irqckyhcja .gt_spanner_row {
+#dybdrfvfrs .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#irqckyhcja .gt_group_heading {
+#dybdrfvfrs .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4630,7 +4786,7 @@ Market Indicators
   text-align: left;
 }
 
-#irqckyhcja .gt_empty_group_heading {
+#dybdrfvfrs .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -4645,15 +4801,15 @@ Market Indicators
   vertical-align: middle;
 }
 
-#irqckyhcja .gt_from_md > :first-child {
+#dybdrfvfrs .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#irqckyhcja .gt_from_md > :last-child {
+#dybdrfvfrs .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#irqckyhcja .gt_row {
+#dybdrfvfrs .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4672,7 +4828,7 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#irqckyhcja .gt_stub {
+#dybdrfvfrs .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4685,7 +4841,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#irqckyhcja .gt_stub_row_group {
+#dybdrfvfrs .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -4699,15 +4855,15 @@ Market Indicators
   vertical-align: top;
 }
 
-#irqckyhcja .gt_row_group_first td {
+#dybdrfvfrs .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#irqckyhcja .gt_row_group_first th {
+#dybdrfvfrs .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#irqckyhcja .gt_summary_row {
+#dybdrfvfrs .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4717,16 +4873,16 @@ Market Indicators
   padding-right: 5px;
 }
 
-#irqckyhcja .gt_first_summary_row {
+#dybdrfvfrs .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_first_summary_row.thick {
+#dybdrfvfrs .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#irqckyhcja .gt_last_summary_row {
+#dybdrfvfrs .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4736,7 +4892,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_grand_summary_row {
+#dybdrfvfrs .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -4746,7 +4902,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#irqckyhcja .gt_first_grand_summary_row {
+#dybdrfvfrs .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4756,7 +4912,7 @@ Market Indicators
   border-top-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_last_grand_summary_row_top {
+#dybdrfvfrs .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -4766,11 +4922,11 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_striped {
+#dybdrfvfrs .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#irqckyhcja .gt_table_body {
+#dybdrfvfrs .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -4779,7 +4935,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_footnotes {
+#dybdrfvfrs .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4793,7 +4949,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_footnote {
+#dybdrfvfrs .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -4802,7 +4958,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#irqckyhcja .gt_sourcenotes {
+#dybdrfvfrs .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -4816,7 +4972,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#irqckyhcja .gt_sourcenote {
+#dybdrfvfrs .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -4824,77 +4980,84 @@ Market Indicators
   padding-right: 5px;
 }
 
-#irqckyhcja .gt_left {
+#dybdrfvfrs .gt_left {
   text-align: left;
 }
 
-#irqckyhcja .gt_center {
+#dybdrfvfrs .gt_center {
   text-align: center;
 }
 
-#irqckyhcja .gt_right {
+#dybdrfvfrs .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#irqckyhcja .gt_font_normal {
+#dybdrfvfrs .gt_font_normal {
   font-weight: normal;
 }
 
-#irqckyhcja .gt_font_bold {
+#dybdrfvfrs .gt_font_bold {
   font-weight: bold;
 }
 
-#irqckyhcja .gt_font_italic {
+#dybdrfvfrs .gt_font_italic {
   font-style: italic;
 }
 
-#irqckyhcja .gt_super {
+#dybdrfvfrs .gt_super {
   font-size: 65%;
 }
 
-#irqckyhcja .gt_footnote_marks {
+#dybdrfvfrs .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#irqckyhcja .gt_asterisk {
+#dybdrfvfrs .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#irqckyhcja .gt_indent_1 {
+#dybdrfvfrs .gt_indent_1 {
   text-indent: 5px;
 }
 
-#irqckyhcja .gt_indent_2 {
+#dybdrfvfrs .gt_indent_2 {
   text-indent: 10px;
 }
 
-#irqckyhcja .gt_indent_3 {
+#dybdrfvfrs .gt_indent_3 {
   text-indent: 15px;
 }
 
-#irqckyhcja .gt_indent_4 {
+#dybdrfvfrs .gt_indent_4 {
   text-indent: 20px;
 }
 
-#irqckyhcja .gt_indent_5 {
+#dybdrfvfrs .gt_indent_5 {
   text-indent: 25px;
 }
 
-#irqckyhcja .katex-display {
+#dybdrfvfrs .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#irqckyhcja div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#dybdrfvfrs div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
 
 <table class="gt_table caption-top" data-quarto-bootstrap="false">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="gt_heading header">
 <td colspan="5" class="gt_heading gt_title gt_font_normal">Texas Housing Market</td>
@@ -4902,18 +5065,26 @@ Market Indicators
 <tr class="gt_heading even">
 <td colspan="5" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border">Top five markets by total sales</td>
 </tr>
-<tr class="gt_col_headings header">
-<th id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<tr class="gt_col_headings gt_spanner_row header">
+<th rowspan="2" id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<th colspan="2" id="Sales-Activity" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Sales Activity
+</div></th>
+<th colspan="2" id="Market-Indicators" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Market Indicators
+</div></th>
+</tr>
+<tr class="gt_col_headings even">
 <th id="total_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Total Sales</th>
-<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Monthly Sales</th>
+<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Monthly Sales</th>
 <th id="avg_price" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Median Price</th>
-<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Inventory</th>
+<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Inventory</th>
 </tr>
 </thead>
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_left" headers="city">Houston</td>
-<td class="gt_row gt_right" headers="total_sales" style="background-color: #FF0000">1,043,999</td>
+<td class="gt_row gt_right" headers="total_sales" style="background-color: #D13E2C">1,043,999</td>
 <td class="gt_row gt_right" headers="avg_sales">5,583</td>
 <td class="gt_row gt_right" headers="avg_price" style="background-color: #BFDFDB; color: #000000">$149,780</td>
 <td class="gt_row gt_right" headers="avg_inventory">5.4</td>
@@ -4952,6 +5123,19 @@ Market Indicators
 </div>
 </div>
 </div>
+<aside class="notes">
+<p>Here, I have used tab_options() to customize the overall appearance of the table by changing the header and column label background colors, font size, and spacing between rows.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="adding-notes-and-sources" class="slide level2 smaller">
 <h2>Adding notes and sources</h2>
@@ -4972,26 +5156,39 @@ Market Indicators
 <span id="cb10-10"><a href=""></a>final_table</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 
+<aside class="notes">
+<p>Tab_source_note allows us to identify where our data comes from. Tab_footnote allows us to provide additional explanations for specific parts of the table.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="adding-notes-and-sources-output" class="slide level2 smaller output-location-slide"><h2>Adding notes and sources</h2><div class="cell output-location-slide">
 <div class="cell-output-display">
-<div id="yihstwhduw" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#yihstwhduw table {
+<div id="doqxakmtzw" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#doqxakmtzw table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#yihstwhduw thead, #yihstwhduw tbody, #yihstwhduw tfoot, #yihstwhduw tr, #yihstwhduw td, #yihstwhduw th {
+#doqxakmtzw thead, #doqxakmtzw tbody, #doqxakmtzw tfoot, #doqxakmtzw tr, #doqxakmtzw td, #doqxakmtzw th {
   border-style: none;
 }
 
-#yihstwhduw p {
+#doqxakmtzw p {
   margin: 0;
   padding: 0;
 }
 
-#yihstwhduw .gt_table {
+#doqxakmtzw .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -5017,13 +5214,13 @@ Market Indicators
   border-left-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_caption {
+#doqxakmtzw .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#yihstwhduw .gt_title {
-  color: #333333;
+#doqxakmtzw .gt_title {
+  color: #FFFFFF;
   font-size: 125%;
   font-weight: initial;
   padding-top: 4px;
@@ -5034,8 +5231,8 @@ Market Indicators
   border-bottom-width: 0;
 }
 
-#yihstwhduw .gt_subtitle {
-  color: #333333;
+#doqxakmtzw .gt_subtitle {
+  color: #FFFFFF;
   font-size: 85%;
   font-weight: initial;
   padding-top: 3px;
@@ -5046,8 +5243,8 @@ Market Indicators
   border-top-width: 0;
 }
 
-#yihstwhduw .gt_heading {
-  background-color: #DCEDEA;
+#doqxakmtzw .gt_heading {
+  background-color: #003366;
   text-align: center;
   border-bottom-color: #FFFFFF;
   border-left-style: none;
@@ -5058,13 +5255,13 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_bottom_border {
+#doqxakmtzw .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_col_headings {
+#doqxakmtzw .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5079,9 +5276,9 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_col_heading {
+#doqxakmtzw .gt_col_heading {
   color: #333333;
-  background-color: #E8E8E8;
+  background-color: #E3DDD0;
   font-size: 100%;
   font-weight: normal;
   text-transform: inherit;
@@ -5099,9 +5296,9 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#yihstwhduw .gt_column_spanner_outer {
+#doqxakmtzw .gt_column_spanner_outer {
   color: #333333;
-  background-color: #E8E8E8;
+  background-color: #E3DDD0;
   font-size: 100%;
   font-weight: normal;
   text-transform: inherit;
@@ -5111,15 +5308,15 @@ Market Indicators
   padding-right: 4px;
 }
 
-#yihstwhduw .gt_column_spanner_outer:first-child {
+#doqxakmtzw .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#yihstwhduw .gt_column_spanner_outer:last-child {
+#doqxakmtzw .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#yihstwhduw .gt_column_spanner {
+#doqxakmtzw .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -5131,11 +5328,11 @@ Market Indicators
   width: 100%;
 }
 
-#yihstwhduw .gt_spanner_row {
+#doqxakmtzw .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#yihstwhduw .gt_group_heading {
+#doqxakmtzw .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5161,7 +5358,7 @@ Market Indicators
   text-align: left;
 }
 
-#yihstwhduw .gt_empty_group_heading {
+#doqxakmtzw .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -5176,15 +5373,15 @@ Market Indicators
   vertical-align: middle;
 }
 
-#yihstwhduw .gt_from_md > :first-child {
+#doqxakmtzw .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#yihstwhduw .gt_from_md > :last-child {
+#doqxakmtzw .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#yihstwhduw .gt_row {
+#doqxakmtzw .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5203,7 +5400,7 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#yihstwhduw .gt_stub {
+#doqxakmtzw .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5216,7 +5413,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#yihstwhduw .gt_stub_row_group {
+#doqxakmtzw .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5230,15 +5427,15 @@ Market Indicators
   vertical-align: top;
 }
 
-#yihstwhduw .gt_row_group_first td {
+#doqxakmtzw .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#yihstwhduw .gt_row_group_first th {
+#doqxakmtzw .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#yihstwhduw .gt_summary_row {
+#doqxakmtzw .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5248,16 +5445,16 @@ Market Indicators
   padding-right: 5px;
 }
 
-#yihstwhduw .gt_first_summary_row {
+#doqxakmtzw .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_first_summary_row.thick {
+#doqxakmtzw .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#yihstwhduw .gt_last_summary_row {
+#doqxakmtzw .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5267,7 +5464,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_grand_summary_row {
+#doqxakmtzw .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5277,7 +5474,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#yihstwhduw .gt_first_grand_summary_row {
+#doqxakmtzw .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5287,7 +5484,7 @@ Market Indicators
   border-top-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_last_grand_summary_row_top {
+#doqxakmtzw .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5297,11 +5494,11 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_striped {
+#doqxakmtzw .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#yihstwhduw .gt_table_body {
+#doqxakmtzw .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5310,7 +5507,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_footnotes {
+#doqxakmtzw .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5324,7 +5521,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_footnote {
+#doqxakmtzw .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -5333,7 +5530,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#yihstwhduw .gt_sourcenotes {
+#doqxakmtzw .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5347,7 +5544,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#yihstwhduw .gt_sourcenote {
+#doqxakmtzw .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -5355,77 +5552,84 @@ Market Indicators
   padding-right: 5px;
 }
 
-#yihstwhduw .gt_left {
+#doqxakmtzw .gt_left {
   text-align: left;
 }
 
-#yihstwhduw .gt_center {
+#doqxakmtzw .gt_center {
   text-align: center;
 }
 
-#yihstwhduw .gt_right {
+#doqxakmtzw .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#yihstwhduw .gt_font_normal {
+#doqxakmtzw .gt_font_normal {
   font-weight: normal;
 }
 
-#yihstwhduw .gt_font_bold {
+#doqxakmtzw .gt_font_bold {
   font-weight: bold;
 }
 
-#yihstwhduw .gt_font_italic {
+#doqxakmtzw .gt_font_italic {
   font-style: italic;
 }
 
-#yihstwhduw .gt_super {
+#doqxakmtzw .gt_super {
   font-size: 65%;
 }
 
-#yihstwhduw .gt_footnote_marks {
+#doqxakmtzw .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#yihstwhduw .gt_asterisk {
+#doqxakmtzw .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#yihstwhduw .gt_indent_1 {
+#doqxakmtzw .gt_indent_1 {
   text-indent: 5px;
 }
 
-#yihstwhduw .gt_indent_2 {
+#doqxakmtzw .gt_indent_2 {
   text-indent: 10px;
 }
 
-#yihstwhduw .gt_indent_3 {
+#doqxakmtzw .gt_indent_3 {
   text-indent: 15px;
 }
 
-#yihstwhduw .gt_indent_4 {
+#doqxakmtzw .gt_indent_4 {
   text-indent: 20px;
 }
 
-#yihstwhduw .gt_indent_5 {
+#doqxakmtzw .gt_indent_5 {
   text-indent: 25px;
 }
 
-#yihstwhduw .katex-display {
+#doqxakmtzw .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#yihstwhduw div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#doqxakmtzw div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
 
 <table class="gt_table caption-top" data-quarto-bootstrap="false">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="gt_heading header">
 <td colspan="5" class="gt_heading gt_title gt_font_normal">Texas Housing Market</td>
@@ -5433,18 +5637,26 @@ Market Indicators
 <tr class="gt_heading even">
 <td colspan="5" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border">Top five markets by total sales</td>
 </tr>
-<tr class="gt_col_headings header">
-<th id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<tr class="gt_col_headings gt_spanner_row header">
+<th rowspan="2" id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<th colspan="2" id="Sales-Activity" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Sales Activity
+</div></th>
+<th colspan="2" id="Market-Indicators" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Market Indicators
+</div></th>
+</tr>
+<tr class="gt_col_headings even">
 <th id="total_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Total Sales</th>
-<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Monthly Sales</th>
+<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Monthly Sales</th>
 <th id="avg_price" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Median Price<span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
-<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Inventory</th>
+<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Inventory</th>
 </tr>
 </thead>
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_left" headers="city">Houston</td>
-<td class="gt_row gt_right" headers="total_sales" style="background-color: #FF0000">1,043,999</td>
+<td class="gt_row gt_right" headers="total_sales" style="background-color: #D13E2C">1,043,999</td>
 <td class="gt_row gt_right" headers="avg_sales">5,583</td>
 <td class="gt_row gt_right" headers="avg_price" style="background-color: #BFDFDB; color: #000000">$149,780</td>
 <td class="gt_row gt_right" headers="avg_inventory">5.4</td>
@@ -5511,23 +5723,23 @@ Market Indicators
 <p><strong>After:</strong></p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="qgzuqfmhyk" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#qgzuqfmhyk table {
+<div id="olybfzskfl" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#olybfzskfl table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#qgzuqfmhyk thead, #qgzuqfmhyk tbody, #qgzuqfmhyk tfoot, #qgzuqfmhyk tr, #qgzuqfmhyk td, #qgzuqfmhyk th {
+#olybfzskfl thead, #olybfzskfl tbody, #olybfzskfl tfoot, #olybfzskfl tr, #olybfzskfl td, #olybfzskfl th {
   border-style: none;
 }
 
-#qgzuqfmhyk p {
+#olybfzskfl p {
   margin: 0;
   padding: 0;
 }
 
-#qgzuqfmhyk .gt_table {
+#olybfzskfl .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -5553,13 +5765,13 @@ Market Indicators
   border-left-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_caption {
+#olybfzskfl .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#qgzuqfmhyk .gt_title {
-  color: #333333;
+#olybfzskfl .gt_title {
+  color: #FFFFFF;
   font-size: 125%;
   font-weight: initial;
   padding-top: 4px;
@@ -5570,8 +5782,8 @@ Market Indicators
   border-bottom-width: 0;
 }
 
-#qgzuqfmhyk .gt_subtitle {
-  color: #333333;
+#olybfzskfl .gt_subtitle {
+  color: #FFFFFF;
   font-size: 85%;
   font-weight: initial;
   padding-top: 3px;
@@ -5582,8 +5794,8 @@ Market Indicators
   border-top-width: 0;
 }
 
-#qgzuqfmhyk .gt_heading {
-  background-color: #DCEDEA;
+#olybfzskfl .gt_heading {
+  background-color: #003366;
   text-align: center;
   border-bottom-color: #FFFFFF;
   border-left-style: none;
@@ -5594,13 +5806,13 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_bottom_border {
+#olybfzskfl .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_col_headings {
+#olybfzskfl .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5615,9 +5827,9 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_col_heading {
+#olybfzskfl .gt_col_heading {
   color: #333333;
-  background-color: #E8E8E8;
+  background-color: #E3DDD0;
   font-size: 100%;
   font-weight: normal;
   text-transform: inherit;
@@ -5635,9 +5847,9 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#qgzuqfmhyk .gt_column_spanner_outer {
+#olybfzskfl .gt_column_spanner_outer {
   color: #333333;
-  background-color: #E8E8E8;
+  background-color: #E3DDD0;
   font-size: 100%;
   font-weight: normal;
   text-transform: inherit;
@@ -5647,15 +5859,15 @@ Market Indicators
   padding-right: 4px;
 }
 
-#qgzuqfmhyk .gt_column_spanner_outer:first-child {
+#olybfzskfl .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#qgzuqfmhyk .gt_column_spanner_outer:last-child {
+#olybfzskfl .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#qgzuqfmhyk .gt_column_spanner {
+#olybfzskfl .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -5667,11 +5879,11 @@ Market Indicators
   width: 100%;
 }
 
-#qgzuqfmhyk .gt_spanner_row {
+#olybfzskfl .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#qgzuqfmhyk .gt_group_heading {
+#olybfzskfl .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5697,7 +5909,7 @@ Market Indicators
   text-align: left;
 }
 
-#qgzuqfmhyk .gt_empty_group_heading {
+#olybfzskfl .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -5712,15 +5924,15 @@ Market Indicators
   vertical-align: middle;
 }
 
-#qgzuqfmhyk .gt_from_md > :first-child {
+#olybfzskfl .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#qgzuqfmhyk .gt_from_md > :last-child {
+#olybfzskfl .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#qgzuqfmhyk .gt_row {
+#olybfzskfl .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5739,7 +5951,7 @@ Market Indicators
   overflow-x: hidden;
 }
 
-#qgzuqfmhyk .gt_stub {
+#olybfzskfl .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5752,7 +5964,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#qgzuqfmhyk .gt_stub_row_group {
+#olybfzskfl .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -5766,15 +5978,15 @@ Market Indicators
   vertical-align: top;
 }
 
-#qgzuqfmhyk .gt_row_group_first td {
+#olybfzskfl .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#qgzuqfmhyk .gt_row_group_first th {
+#olybfzskfl .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#qgzuqfmhyk .gt_summary_row {
+#olybfzskfl .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5784,16 +5996,16 @@ Market Indicators
   padding-right: 5px;
 }
 
-#qgzuqfmhyk .gt_first_summary_row {
+#olybfzskfl .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_first_summary_row.thick {
+#olybfzskfl .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#qgzuqfmhyk .gt_last_summary_row {
+#olybfzskfl .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5803,7 +6015,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_grand_summary_row {
+#olybfzskfl .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -5813,7 +6025,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#qgzuqfmhyk .gt_first_grand_summary_row {
+#olybfzskfl .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5823,7 +6035,7 @@ Market Indicators
   border-top-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_last_grand_summary_row_top {
+#olybfzskfl .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -5833,11 +6045,11 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_striped {
+#olybfzskfl .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#qgzuqfmhyk .gt_table_body {
+#olybfzskfl .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -5846,7 +6058,7 @@ Market Indicators
   border-bottom-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_footnotes {
+#olybfzskfl .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5860,7 +6072,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_footnote {
+#olybfzskfl .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -5869,7 +6081,7 @@ Market Indicators
   padding-right: 5px;
 }
 
-#qgzuqfmhyk .gt_sourcenotes {
+#olybfzskfl .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -5883,7 +6095,7 @@ Market Indicators
   border-right-color: #D3D3D3;
 }
 
-#qgzuqfmhyk .gt_sourcenote {
+#olybfzskfl .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -5891,77 +6103,84 @@ Market Indicators
   padding-right: 5px;
 }
 
-#qgzuqfmhyk .gt_left {
+#olybfzskfl .gt_left {
   text-align: left;
 }
 
-#qgzuqfmhyk .gt_center {
+#olybfzskfl .gt_center {
   text-align: center;
 }
 
-#qgzuqfmhyk .gt_right {
+#olybfzskfl .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#qgzuqfmhyk .gt_font_normal {
+#olybfzskfl .gt_font_normal {
   font-weight: normal;
 }
 
-#qgzuqfmhyk .gt_font_bold {
+#olybfzskfl .gt_font_bold {
   font-weight: bold;
 }
 
-#qgzuqfmhyk .gt_font_italic {
+#olybfzskfl .gt_font_italic {
   font-style: italic;
 }
 
-#qgzuqfmhyk .gt_super {
+#olybfzskfl .gt_super {
   font-size: 65%;
 }
 
-#qgzuqfmhyk .gt_footnote_marks {
+#olybfzskfl .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#qgzuqfmhyk .gt_asterisk {
+#olybfzskfl .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#qgzuqfmhyk .gt_indent_1 {
+#olybfzskfl .gt_indent_1 {
   text-indent: 5px;
 }
 
-#qgzuqfmhyk .gt_indent_2 {
+#olybfzskfl .gt_indent_2 {
   text-indent: 10px;
 }
 
-#qgzuqfmhyk .gt_indent_3 {
+#olybfzskfl .gt_indent_3 {
   text-indent: 15px;
 }
 
-#qgzuqfmhyk .gt_indent_4 {
+#olybfzskfl .gt_indent_4 {
   text-indent: 20px;
 }
 
-#qgzuqfmhyk .gt_indent_5 {
+#olybfzskfl .gt_indent_5 {
   text-indent: 25px;
 }
 
-#qgzuqfmhyk .katex-display {
+#olybfzskfl .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#qgzuqfmhyk div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#olybfzskfl div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
 
 <table class="gt_table caption-top" data-quarto-bootstrap="false">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="gt_heading header">
 <td colspan="5" class="gt_heading gt_title gt_font_normal">Texas Housing Market</td>
@@ -5969,18 +6188,26 @@ Market Indicators
 <tr class="gt_heading even">
 <td colspan="5" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border">Top five markets by total sales</td>
 </tr>
-<tr class="gt_col_headings header">
-<th id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<tr class="gt_col_headings gt_spanner_row header">
+<th rowspan="2" id="city" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col">Market</th>
+<th colspan="2" id="Sales-Activity" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Sales Activity
+</div></th>
+<th colspan="2" id="Market-Indicators" class="gt_center gt_columns_top_border gt_column_spanner_outer" data-quarto-table-cell-role="th" scope="colgroup"><div class="gt_column_spanner">
+Market Indicators
+</div></th>
+</tr>
+<tr class="gt_col_headings even">
 <th id="total_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Total Sales</th>
-<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Monthly Sales</th>
+<th id="avg_sales" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Monthly Sales</th>
 <th id="avg_price" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Median Price<span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
-<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Inventory</th>
+<th id="avg_inventory" class="gt_col_heading gt_columns_bottom_border gt_right" data-quarto-table-cell-role="th" scope="col">Avg. Inventory</th>
 </tr>
 </thead>
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_left" headers="city">Houston</td>
-<td class="gt_row gt_right" headers="total_sales" style="background-color: #FF0000">1,043,999</td>
+<td class="gt_row gt_right" headers="total_sales" style="background-color: #D13E2C">1,043,999</td>
 <td class="gt_row gt_right" headers="avg_sales">5,583</td>
 <td class="gt_row gt_right" headers="avg_price" style="background-color: #BFDFDB; color: #000000">$149,780</td>
 <td class="gt_row gt_right" headers="avg_inventory">5.4</td>
@@ -6028,12 +6255,21 @@ Market Indicators
 </div>
 </div>
 </div></div>
+</section>
+<section id="references" class="slide level2">
+<h2>References</h2>
+<ul>
+<li class="fragment">https://gt.rstudio.com/articles/gt.html</li>
+<li class="fragment">https://gt.rstudio.com/reference/index.html</li>
+<li class="fragment"><a href="https://quarto.org/docs/presentations/revealjs/">Quarto Reveal.js Documentation</a></li>
+</ul>
+<p>Questions?</p>
 
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-
+<p><a href="https://gt.rstudio.com/">gt Documentation</a> | <a href="https://gt.rstudio.com/reference/">Referance</a></p>
 </div>
 </div></div>
 
